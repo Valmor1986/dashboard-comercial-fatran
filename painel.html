@@ -1543,7 +1543,7 @@ function forecastDoPeriodo(rows, ano, mesesSet){
 // reconstruir isso). Esse ledger ainda não alimenta nenhuma tela do painel; é o material bruto pra,
 // depois de alguns ciclos de atualização, construir uma visão de "consultar agosto meses depois e
 // ver o que aconteceu com cada carga" sem depender só do snapshot do mês corrente.
-const IF = {ANO:0, MES:1, DIA:2, CLI:3, SEG:4, TOTAL:5, CANC:6, POST:7, ORIG:8, DEST:9, EMB:10};
+const IF = {ANO:0, MES:1, DIA:2, CLI:3, SEG:4, TOTAL:5, CANC:6, POST:7, ORIG:8, DEST:9, EMB:10, FAT:11};
 function implantAll(){ return (DATA.implantados && DATA.implantados.facts) || []; }
 function implantSubset(){
   return implantAll().filter(r=>
@@ -1556,11 +1556,11 @@ function implantPeriodRows(sub, ano, mes){
 }
 function implantCur(){ return implantPeriodRows(implantSubset(), SEL.ano, SEL.meses); }
 function implantTotais(rows){
-  return rows.reduce((a,r)=>{ a.total+=r[IF.TOTAL]; a.canc+=r[IF.CANC]; a.post+=r[IF.POST]; return a; }, {total:0,canc:0,post:0});
+  return rows.reduce((a,r)=>{ a.total+=r[IF.TOTAL]; a.canc+=r[IF.CANC]; a.post+=r[IF.POST]; a.fat+=(r[IF.FAT]||0); return a; }, {total:0,canc:0,post:0,fat:0});
 }
 function implantSaldo(rows, jaFaturadoTon){
   const t = implantTotais(rows);
-  return Math.max(0, t.total - t.canc - (jaFaturadoTon||0));
+  return Math.max(0, t.total - t.canc - t.fat);
 }
 // "Postergado" precisa olhar pra FRENTE, não pro mês selecionado: o campo POST de um bucket
 // (ano,mês) representa cargas com Situação=POSTERGADA cuja Programação ATUAL cai naquele bucket —
@@ -1625,8 +1625,8 @@ function implantAtomos(){
   const g = {};
   implantCur().forEach(r=>{
     const key = r[IF.CLI]+'_'+r[IF.SEG];
-    const a = g[key] || (g[key] = {cli:r[IF.CLI], seg:r[IF.SEG], total:0, canc:0, post:0, fat:0});
-    a.total += r[IF.TOTAL]; a.canc += r[IF.CANC]; a.post += r[IF.POST];
+    const a = g[key] || (g[key] = {cli:r[IF.CLI], seg:r[IF.SEG], total:0, canc:0, post:0, fat:0, fat1:0});
+    a.total += r[IF.TOTAL]; a.canc += r[IF.CANC]; a.post += r[IF.POST]; a.fat1 += (r[IF.FAT]||0);
   });
   return g;
 }
@@ -1645,12 +1645,13 @@ function implantCalculo(cur, jaFaturadoTonReal, clientesPermitidos){
   const postSeg = implantPostSeguintePorAtomo();
   const fatAtom = {};
   cur.forEach(r=>{ const key=r[F.CLI]+'_'+r[F.SEG]; fatAtom[key]=(fatAtom[key]||0)+r[F.TON]; });
-  let saldoTonTotal = 0, projRsTotal = 0, totalImplant = 0, totalCanc = 0, totalPostSeg = 0;
+  let saldoTonTotal = 0, projRsTotal = 0, totalImplant = 0, totalCanc = 0, totalPostSeg = 0, totalFat1 = 0;
   const porCliente = {}, porSegmento = {}, porClienteTon = {}, porSegmentoTon = {};
   Object.entries(atomos).forEach(([key,a])=>{
     if(clientesPermitidos && !clientesPermitidos.has(a.cli)) return;
-    totalImplant += a.total; totalCanc += a.canc;
-    const jaFat = fatAtom[key] || 0;
+    totalImplant += a.total; totalCanc += a.canc; totalFat1 += a.fat1;
+    // Regra de 28/11 (Valmor): Serie com 1 = ja faturado; tudo que nao tem 1 (e nao esta cancelado) ainda esta a faturar.
+    const jaFat = a.fat1;
     // Postergado ENTRA na subtracao do saldo (ajuste de 09/2026, pedido do Valmor: pro painel,
     // diferente do BI oficial, Saldo = Implantado - Cancelado - Postergado - Faturado). O Postergado
     // usado aqui é o do MÊS SEGUINTE ao selecionado (implantPostSeguintePorAtomo), nunca o do próprio
@@ -1687,7 +1688,7 @@ function implantCalculo(cur, jaFaturadoTonReal, clientesPermitidos){
   // vendedor/terceiro filtrado, usar o Postergado bruto da frota vazaria postergado de clientes de
   // FORA do filtro pro card do vendedor filtrado -- mesmo bug de vazamento já corrigido em 09/2026
   // pra Implantado/Cancelado (ver comentário logo abaixo), agora estendido ao Postergado.
-  const saldoTonGlobal = Math.max(0, totalImplant - totalCanc - jf);
+  const saldoTonGlobal = Math.max(0, totalImplant - totalCanc - totalFat1);
   const ticketFrotaAtual = saldoTonTotal>0 ? (projRsTotal/saldoTonTotal) : ticketMedioGeral();
   const projRsGlobal = saldoTonGlobal * ticketFrotaAtual;
   return {saldoTonTotal, projRsTotal, porCliente, porSegmento, porClienteTon, porSegmentoTon, saldoTonGlobal, projRsGlobal, totalPostSeg};
@@ -1864,8 +1865,8 @@ function renderImplantRow(implCalc, jaFaturadoTon){
   const postergadoSeguinte = implantPostergadoMesSeguinte();
   const cards = [
     {label:'Total implantado', value: ton(totalImplantLiq), tone:''},
-    {label:'Já faturado', value: ton(jaFaturadoTon||0), tone:'ok-tone'},
-    {label:'Saldo a faturar', value: ton(totSaldo), tone:'ok-tone'},
+    {label:'Já faturado (série 1)', value: ton(t.fat), tone:'ok-tone'},
+    {label:'Saldo a faturar (sem 1 na série)', value: ton(totSaldo), tone:'ok-tone'},
     {label:'Total cancelado', value: ton(t.canc), tone:'danger-tone'},
     {label:'Total postergado', value: ton(postergadoSeguinte), tone:''},
   ];
