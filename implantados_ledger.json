@@ -72177,6 +72177,20 @@
      "para_ano": 2026,
      "para_mes": 11,
      "detectado_em": "2026-11-28"
+    },
+    {
+     "de_ano": 2026,
+     "de_mes": 11,
+     "para_ano": 2026,
+     "para_mes": 9,
+     "detectado_em": "2026-11-30"
+    },
+    {
+     "de_ano": 2026,
+     "de_mes": 9,
+     "para_ano": 2026,
+     "para_mes": 11,
+     "detectado_em": "2026-11-30"
     }
    ],
    "saiu_do_pipeline_em": null,
@@ -79545,7 +79559,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -79706,7 +79720,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 1,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -85687,7 +85701,7 @@
   "49794": {
    "pagador": "CITAB",
    "grupo": "Grupo CITAB",
-   "peso_ton": 14.0,
+   "peso_ton": 18.0,
    "primeiro_visto_em": "2026-10-18",
    "primeira_posicao": {
     "ano": 2026,
@@ -85697,8 +85711,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
-    "situacao": "CANCELADA"
+    "dia": 30,
+    "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -85985,7 +85999,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
@@ -89094,7 +89108,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 1,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -89473,6 +89487,20 @@
      "para_ano": 2026,
      "para_mes": 11,
      "detectado_em": "2026-11-28"
+    },
+    {
+     "de_ano": 2026,
+     "de_mes": 11,
+     "para_ano": 2026,
+     "para_mes": 10,
+     "detectado_em": "2026-11-30"
+    },
+    {
+     "de_ano": 2026,
+     "de_mes": 10,
+     "para_ano": 2026,
+     "para_mes": 11,
+     "detectado_em": "2026-11-30"
     }
    ],
    "saiu_do_pipeline_em": null,
@@ -91991,7 +92019,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -92001,7 +92029,7 @@
   "50010": {
    "pagador": "MULTICARBO",
    "grupo": "Grupo MULTICARBO",
-   "peso_ton": 17.0,
+   "peso_ton": 28.0,
    "primeiro_visto_em": "2026-11-02",
    "primeira_posicao": {
     "ano": 2026,
@@ -92012,7 +92040,7 @@
     "ano": 2026,
     "mes": 11,
     "dia": 30,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -92035,8 +92063,8 @@
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
-   "saiu_do_pipeline_em": null,
-   "situacao_na_saida": null
+   "saiu_do_pipeline_em": "2026-11-30",
+   "situacao_na_saida": "NÃO INICIADA"
   },
   "50049": {
    "pagador": "SPOTX LOGISTICA LTDA",
@@ -93286,11 +93314,19 @@
    "rastreamento_desde": "2026-11-10",
    "posicao_atual": {
     "ano": 2026,
-    "mes": 11,
-    "dia": 30,
+    "mes": 12,
+    "dia": 5,
     "situacao": "NÃO INICIADA"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 11,
+     "para_ano": 2026,
+     "para_mes": 12,
+     "detectado_em": "2026-11-30"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -93306,11 +93342,19 @@
    "rastreamento_desde": "2026-11-10",
    "posicao_atual": {
     "ano": 2026,
-    "mes": 11,
-    "dia": 30,
+    "mes": 12,
+    "dia": 5,
     "situacao": "NÃO INICIADA"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 11,
+     "para_ano": 2026,
+     "para_mes": 12,
+     "detectado_em": "2026-11-30"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -93327,7 +93371,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 30,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -93651,8 +93695,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
-    "situacao": "EM ANDAMENTO"
+    "dia": 30,
+    "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -96015,7 +96059,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -96115,7 +96159,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -96145,7 +96189,7 @@
   "50232": {
    "pagador": "KRONA JOINVILLE",
    "grupo": "Grupo Krona",
-   "peso_ton": 29.0,
+   "peso_ton": 30.0,
    "primeiro_visto_em": "2026-11-18",
    "primeira_posicao": {
     "ano": 2026,
@@ -97075,7 +97119,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -97123,7 +97167,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -98132,7 +98176,7 @@
     "ano": 2026,
     "mes": 11,
     "dia": 30,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98179,7 +98223,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -98199,7 +98243,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -98507,7 +98551,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 30,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -98527,7 +98571,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -98547,7 +98591,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 11,
-    "dia": 27,
+    "dia": 28,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -98855,7 +98899,7 @@
    "situacao_na_saida": null
   }
  },
- "ultima_atualizacao": "2026-11-28",
+ "ultima_atualizacao": "2026-11-30",
  "observacao_18_10": "Atualizacao 18/10 22h: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba foram marcadas como saida.",
  "observacao_25_10": "Atualizacao 25/10: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba marcadas como saida.",
  "observacao_27_10": "Atualizacao 27/10: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba marcadas como saida.",
@@ -98868,5 +98912,6 @@
  "observacao_19_11": "Atualizacao 19/11: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba marcadas como saida.",
  "observacao_24_11": "Atualizacao 24/11: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba marcadas como saida.",
  "observacao_26_11": "Atualizacao 26/11: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba marcadas como saida.",
- "observacao_28_11": "Atualizacao 28/11: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba marcadas como saida."
+ "observacao_28_11": "Atualizacao 28/11: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba marcadas como saida.",
+ "observacao_30_11": "Atualizacao 30/11: aba IMPLANTADOS completa (jan a dez). Cargas ausentes da aba marcadas como saida."
 }
