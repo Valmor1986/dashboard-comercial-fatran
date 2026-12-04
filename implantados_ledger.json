@@ -1366,7 +1366,7 @@
   },
   "45591": {
    "pagador": "GT MATRIZ",
-   "grupo": "Grupo GT",
+   "grupo": "Grupo Global Trend",
    "peso_ton": 14.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -1946,7 +1946,7 @@
   },
   "45617": {
    "pagador": "COMPANHIA SIDERURGICA DO ESPIRITO SANTO S.A.",
-   "grupo": "Grupo Simec ES",
+   "grupo": "Grupo Simec",
    "peso_ton": 38.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -6866,7 +6866,7 @@
   },
   "45607": {
    "pagador": "CONSTRUTORA JUSTINIANO ROCHA LTDA",
-   "grupo": "Grupo CONSTRUTORA",
+   "grupo": "Grupo CONSTRUTORA JUSTINIANO",
    "peso_ton": 6.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -7246,7 +7246,7 @@
   },
   "45890": {
    "pagador": "COMPANHIA SIDERURGICA DO ESPIRITO SANTO S.A.",
-   "grupo": "Grupo Simec ES",
+   "grupo": "Grupo Simec",
    "peso_ton": 38.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -91298,7 +91298,7 @@
   },
   "50029": {
    "pagador": "COMPANHIA SIDERURGICA DO ESPIRITO SANTO S.A.",
-   "grupo": "Grupo Simec ES",
+   "grupo": "Grupo Simec",
    "peso_ton": 0.0,
    "primeiro_visto_em": "2026-11-02",
    "primeira_posicao": {
@@ -91318,7 +91318,7 @@
   },
   "50030": {
    "pagador": "COMPANHIA SIDERURGICA DO ESPIRITO SANTO S.A.",
-   "grupo": "Grupo Simec ES",
+   "grupo": "Grupo Simec",
    "peso_ton": 0.0,
    "primeiro_visto_em": "2026-11-02",
    "primeira_posicao": {
@@ -91338,7 +91338,7 @@
   },
   "50031": {
    "pagador": "COMPANHIA SIDERURGICA DO ESPIRITO SANTO S.A.",
-   "grupo": "Grupo Simec ES",
+   "grupo": "Grupo Simec",
    "peso_ton": 8.0,
    "primeiro_visto_em": "2026-11-02",
    "primeira_posicao": {
@@ -91378,7 +91378,7 @@
   },
   "49972": {
    "pagador": "R&S CALCADOS",
-   "grupo": "GRUPO  R&S CALCADOS",
+   "grupo": "GRUPO R&S CALCADOS",
    "peso_ton": 30.0,
    "primeiro_visto_em": "2026-11-02",
    "primeira_posicao": {
@@ -92250,7 +92250,7 @@
   },
   "50056": {
    "pagador": "BUFALO INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA",
-   "grupo": "Grupo Bufalo",
+   "grupo": "Grupo BUFALO",
    "peso_ton": 10.0,
    "primeiro_visto_em": "2026-11-10",
    "primeira_posicao": {
@@ -92750,7 +92750,7 @@
   },
   "50062": {
    "pagador": "R&S CALCADOS",
-   "grupo": "GRUPO  R&S CALCADOS",
+   "grupo": "GRUPO R&S CALCADOS",
    "peso_ton": 30.0,
    "primeiro_visto_em": "2026-11-10",
    "primeira_posicao": {
@@ -92930,7 +92930,7 @@
   },
   "50063": {
    "pagador": "R&S CALCADOS",
-   "grupo": "GRUPO  R&S CALCADOS",
+   "grupo": "GRUPO R&S CALCADOS",
    "peso_ton": 30.0,
    "primeiro_visto_em": "2026-11-10",
    "primeira_posicao": {
@@ -95336,7 +95336,7 @@
   },
   "50195": {
    "pagador": "COMPANHIA SIDERURGICA DO ESPIRITO SANTO S.A.",
-   "grupo": "Grupo Simec ES",
+   "grupo": "Grupo Simec",
    "peso_ton": 39.0,
    "primeiro_visto_em": "2026-11-18",
    "primeira_posicao": {
@@ -96504,7 +96504,7 @@
   },
   "50256": {
    "pagador": "INDUSTRIA DE MADEIRAS FAQUEADAS IPUMIRIM",
-   "grupo": "Grupo INDUSTRIA",
+   "grupo": "Grupo FAQUEADAS IPUMIRIM",
    "peso_ton": 1.0,
    "primeiro_visto_em": "2026-11-19",
    "primeira_posicao": {
@@ -98599,7 +98599,7 @@
   },
   "50307": {
    "pagador": "COMPANHIA SIDERURGICA DO ESPIRITO SANTO S.A.",
-   "grupo": "Grupo Simec ES",
+   "grupo": "Grupo Simec",
    "peso_ton": 38.0,
    "primeiro_visto_em": "2026-11-26",
    "primeira_posicao": {
