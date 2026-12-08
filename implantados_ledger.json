@@ -78546,7 +78546,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -79664,7 +79664,7 @@
   },
   "47872": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -79684,7 +79684,7 @@
   },
   "47873": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -79744,7 +79744,7 @@
   },
   "47899": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -79824,7 +79824,7 @@
   },
   "47900": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -79873,7 +79873,7 @@
   "48803": {
    "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
    "grupo": "Grupo Miner San",
-   "peso_ton": 32.0,
+   "peso_ton": 33.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
     "ano": 2026,
@@ -79948,7 +79948,7 @@
   },
   "47901": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -79959,7 +79959,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 9,
+    "dia": 14,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -79968,7 +79968,7 @@
   },
   "47902": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
@@ -86167,12 +86167,20 @@
    },
    "rastreamento_desde": "2026-10-18",
    "posicao_atual": {
-    "ano": 2026,
-    "mes": 12,
-    "dia": 16,
-    "situacao": "NÃO INICIADA"
+    "ano": 2027,
+    "mes": 1,
+    "dia": 8,
+    "situacao": "POSTERGADA ( NÃO INICIADA )"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 12,
+     "para_ano": 2027,
+     "para_mes": 1,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -89118,7 +89126,7 @@
   },
   "49837": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-10-25",
    "primeira_posicao": {
@@ -90381,7 +90389,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 8,
+    "dia": 9,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
@@ -95784,7 +95792,7 @@
   },
   "50196": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-11-18",
    "primeira_posicao": {
@@ -97744,7 +97752,7 @@
   },
   "50343": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-11-26",
    "primeira_posicao": {
@@ -97764,7 +97772,7 @@
   },
   "50344": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-11-26",
    "primeira_posicao": {
@@ -97995,7 +98003,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 11,
+    "dia": 15,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -98015,7 +98023,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 11,
+    "dia": 15,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -98055,7 +98063,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 9,
+    "dia": 11,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -98075,7 +98083,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 9,
+    "dia": 11,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -99023,7 +99031,7 @@
   },
   "50370": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-11-28",
    "primeira_posicao": {
@@ -99043,7 +99051,7 @@
   },
   "50369": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-11-28",
    "primeira_posicao": {
@@ -99063,7 +99071,7 @@
   },
   "50368": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-11-28",
    "primeira_posicao": {
@@ -99083,7 +99091,7 @@
   },
   "50367": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-11-28",
    "primeira_posicao": {
@@ -99183,7 +99191,7 @@
   },
   "50391": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 16.0,
    "primeiro_visto_em": "2026-12-01",
    "primeira_posicao": {
@@ -100244,7 +100252,7 @@
   "50515": {
    "pagador": "USINA FORTALEZA IND E COM DE MASSA FINA LTDA",
    "grupo": "Grupo Usina Fortaleza",
-   "peso_ton": 38.0,
+   "peso_ton": 13.0,
    "primeiro_visto_em": "2026-12-08",
    "primeira_posicao": {
     "ano": 2026,
@@ -100355,7 +100363,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 8,
-    "situacao": "EM ANDAMENTO"
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -100375,7 +100383,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 8,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -100435,7 +100443,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -100454,8 +100462,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -100475,7 +100483,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -100495,7 +100503,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -101543,7 +101551,7 @@
   },
   "50416": {
    "pagador": "MINERIOS OURO BRANCO LT",
-   "grupo": "Grupo Minerios",
+   "grupo": "Grupo Minerios Ouro Branco",
    "peso_ton": 33.0,
    "primeiro_visto_em": "2026-12-08",
    "primeira_posicao": {
@@ -101915,6 +101923,106 @@
     "ano": 2027,
     "mes": 6,
     "dia": 28,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50531": {
+   "pagador": "USINA FORTALEZA IND E COM DE MASSA FINA LTDA",
+   "grupo": "Grupo Usina Fortaleza",
+   "peso_ton": 26.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50532": {
+   "pagador": "R D R TRANSPORTES LTDA EM RECUPERACAO JUDICIAL",
+   "grupo": "Grupo Rdr Transportes",
+   "peso_ton": 25.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50530": {
+   "pagador": "PLANET COLOR INDUSTRIA DE TERMOPLASTICOS LTDA",
+   "grupo": "Grupo Planet Color",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 9,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50529": {
+   "pagador": "PLANET COLOR INDUSTRIA DE TERMOPLASTICOS LTDA",
+   "grupo": "Grupo Planet Color",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 11,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50528": {
+   "pagador": "PLANET COLOR INDUSTRIA DE TERMOPLASTICOS LTDA",
+   "grupo": "Grupo Planet Color",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 14,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
