@@ -79071,8 +79071,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -79608,7 +79608,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 1,
-    "situacao": "NÃO INICIADA"
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [
     {
@@ -79655,7 +79655,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -79715,8 +79715,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
-    "situacao": "NÃO INICIADA"
+    "dia": 2,
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -79725,7 +79725,7 @@
   "49274": {
    "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
    "grupo": "Grupo Miner San",
-   "peso_ton": 32.0,
+   "peso_ton": 33.0,
    "primeiro_visto_em": "2026-09-18",
    "primeira_posicao": {
     "ano": 2026,
@@ -79735,7 +79735,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -79756,7 +79756,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 3,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -79776,7 +79776,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -79796,7 +79796,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -79816,7 +79816,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -79863,8 +79863,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -79883,8 +79883,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 7,
-    "situacao": "NÃO INICIADA"
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -80085,12 +80085,20 @@
    },
    "rastreamento_desde": "2026-09-18",
    "posicao_atual": {
-    "ano": 2026,
-    "mes": 12,
-    "dia": 14,
+    "ano": 2027,
+    "mes": 1,
+    "dia": 15,
     "situacao": "NÃO INICIADA"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 12,
+     "para_ano": 2027,
+     "para_mes": 1,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -80127,7 +80135,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 15,
+    "dia": 11,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -80207,8 +80215,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "dia": 9,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -85741,8 +85749,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
-    "situacao": "NÃO INICIADA"
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -85949,8 +85957,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -85997,7 +86005,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -86007,7 +86015,7 @@
   "49655": {
    "pagador": "CARTINT FILIAL",
    "grupo": "Grupo Cartint",
-   "peso_ton": 30.0,
+   "peso_ton": 33.0,
    "primeiro_visto_em": "2026-10-18",
    "primeira_posicao": {
     "ano": 2026,
@@ -86018,7 +86026,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -86083,12 +86091,20 @@
    },
    "rastreamento_desde": "2026-10-18",
    "posicao_atual": {
-    "ano": 2026,
-    "mes": 12,
-    "dia": 15,
-    "situacao": "NÃO INICIADA"
+    "ano": 2027,
+    "mes": 1,
+    "dia": 8,
+    "situacao": "POSTERGADA ( NÃO INICIADA )"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 12,
+     "para_ano": 2027,
+     "para_mes": 1,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -86103,12 +86119,20 @@
    },
    "rastreamento_desde": "2026-10-18",
    "posicao_atual": {
-    "ano": 2026,
-    "mes": 12,
-    "dia": 16,
+    "ano": 2027,
+    "mes": 1,
+    "dia": 14,
     "situacao": "NÃO INICIADA"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 12,
+     "para_ano": 2027,
+     "para_mes": 1,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -89038,7 +89062,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -89105,8 +89129,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
-    "situacao": "NÃO INICIADA"
+    "dia": 3,
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [
     {
@@ -89153,7 +89177,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -89201,8 +89225,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -89221,7 +89245,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
+    "dia": 11,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -89241,7 +89265,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 11,
+    "dia": 14,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -89299,12 +89323,20 @@
    },
    "rastreamento_desde": "2026-10-25",
    "posicao_atual": {
-    "ano": 2026,
-    "mes": 12,
-    "dia": 15,
+    "ano": 2027,
+    "mes": 1,
+    "dia": 12,
     "situacao": "NÃO INICIADA"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 12,
+     "para_ano": 2027,
+     "para_mes": 1,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -89319,12 +89351,20 @@
    },
    "rastreamento_desde": "2026-10-25",
    "posicao_atual": {
-    "ano": 2026,
-    "mes": 12,
-    "dia": 31,
+    "ano": 2027,
+    "mes": 1,
+    "dia": 4,
     "situacao": "NÃO INICIADA"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 12,
+     "para_ano": 2027,
+     "para_mes": 1,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -89786,7 +89826,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -89806,7 +89846,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 11,
-    "situacao": "NÃO INICIADA"
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -90341,8 +90381,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -91929,8 +91969,8 @@
      "detectado_em": "2026-11-10"
     }
    ],
-   "saiu_do_pipeline_em": null,
-   "situacao_na_saida": null
+   "saiu_do_pipeline_em": "2026-12-08",
+   "situacao_na_saida": "NÃO INICIADA"
   },
   "50027": {
    "pagador": "ACO SOLUCOES EM DRENAGEM LTDA",
@@ -91945,7 +91985,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "POSTERGADA ( EM ANDAMENTO)"
    },
    "historico_postergacoes": [
@@ -93081,8 +93121,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -93329,8 +93369,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 3,
-    "situacao": "NÃO INICIADA"
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -93389,8 +93429,8 @@
      "detectado_em": "2026-11-30"
     }
    ],
-   "saiu_do_pipeline_em": null,
-   "situacao_na_saida": null
+   "saiu_do_pipeline_em": "2026-12-08",
+   "situacao_na_saida": "NÃO INICIADA"
   },
   "50067": {
    "pagador": "PROQUITEC IND. DE PRODUTOS QUIMICOS E REP. COM. S.A",
@@ -93405,7 +93445,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 5,
+    "dia": 14,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [
@@ -93608,7 +93648,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 7,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -93896,7 +93936,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 3,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
     {
@@ -94563,7 +94603,7 @@
    "posicao_atual": {
     "ano": 2027,
     "mes": 1,
-    "dia": 4,
+    "dia": 22,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -94583,8 +94623,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 7,
-    "situacao": "NÃO INICIADA"
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -95042,11 +95082,19 @@
    "rastreamento_desde": "2026-11-16",
    "posicao_atual": {
     "ano": 2027,
-    "mes": 1,
-    "dia": 18,
-    "situacao": "NÃO INICIADA"
+    "mes": 2,
+    "dia": 5,
+    "situacao": "POSTERGADA ( NÃO INICIADA )"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2027,
+     "de_mes": 1,
+     "para_ano": 2027,
+     "para_mes": 2,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -95063,7 +95111,7 @@
    "posicao_atual": {
     "ano": 2027,
     "mes": 1,
-    "dia": 18,
+    "dia": 25,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -95103,7 +95151,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
+    "dia": 14,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [
@@ -95747,7 +95795,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [
@@ -96335,7 +96383,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -96356,7 +96404,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -96376,7 +96424,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 7,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -96395,7 +96443,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 8,
+    "dia": 10,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
@@ -96413,12 +96461,20 @@
    },
    "rastreamento_desde": "2026-11-18",
    "posicao_atual": {
-    "ano": 2026,
-    "mes": 12,
-    "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "ano": 2027,
+    "mes": 1,
+    "dia": 6,
+    "situacao": "POSTERGADA ( NÃO INICIADA )"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 12,
+     "para_ano": 2027,
+     "para_mes": 1,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -96433,12 +96489,20 @@
    },
    "rastreamento_desde": "2026-11-18",
    "posicao_atual": {
-    "ano": 2026,
-    "mes": 12,
-    "dia": 7,
-    "situacao": "NÃO INICIADA"
+    "ano": 2027,
+    "mes": 1,
+    "dia": 4,
+    "situacao": "POSTERGADA ( NÃO INICIADA )"
    },
-   "historico_postergacoes": [],
+   "historico_postergacoes": [
+    {
+     "de_ano": 2026,
+     "de_mes": 12,
+     "para_ano": 2027,
+     "para_mes": 1,
+     "detectado_em": "2026-12-08"
+    }
+   ],
    "saiu_do_pipeline_em": null,
    "situacao_na_saida": null
   },
@@ -96584,7 +96648,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 8,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -97992,7 +98056,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98012,7 +98076,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 9,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98032,7 +98096,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 8,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98052,7 +98116,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 7,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98072,7 +98136,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 7,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98091,8 +98155,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "dia": 7,
+    "situacao": "CANCELADA"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98112,7 +98176,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98131,8 +98195,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "dia": 5,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98151,8 +98215,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98171,8 +98235,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98191,8 +98255,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 4,
-    "situacao": "NÃO INICIADA"
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98212,7 +98276,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98232,7 +98296,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -98334,8 +98398,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 2,
-    "situacao": "POSTERGADA ( NÃO INICIADA )"
+    "dia": 4,
+    "situacao": "POSTERGADA ( EM ANDAMENTO)"
    },
    "historico_postergacoes": [
     {
@@ -98422,8 +98486,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 2,
-    "situacao": "POSTERGADA ( NÃO INICIADA )"
+    "dia": 9,
+    "situacao": "POSTERGADA ( EM ANDAMENTO)"
    },
    "historico_postergacoes": [
     {
@@ -98910,7 +98974,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -98951,7 +99015,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 7,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -99050,7 +99114,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 2,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -99090,7 +99154,7 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
+    "dia": 8,
     "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
@@ -99130,8 +99194,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 1,
-    "situacao": "NÃO INICIADA"
+    "dia": 9,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -99151,7 +99215,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 2,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -99171,7 +99235,7 @@
     "ano": 2026,
     "mes": 12,
     "dia": 3,
-    "situacao": "NÃO INICIADA"
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -99190,8 +99254,8 @@
    "posicao_atual": {
     "ano": 2026,
     "mes": 12,
-    "dia": 3,
-    "situacao": "NÃO INICIADA"
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
    },
    "historico_postergacoes": [],
    "saiu_do_pipeline_em": null,
@@ -99271,6 +99335,2586 @@
     "ano": 2027,
     "mes": 1,
     "dia": 5,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50411": {
+   "pagador": "TRAMONTINA RS",
+   "grupo": "Grupo Tramontina",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50424": {
+   "pagador": "BRASCOLA",
+   "grupo": "Grupo Brascola",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50432": {
+   "pagador": "DRIFT COMERCIO DE ALIMENTOS S A.",
+   "grupo": "Grupo Carone",
+   "peso_ton": 3.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50433": {
+   "pagador": "DRIFT COMERCIO DE ALIMENTOS S/A.",
+   "grupo": "Grupo Carone",
+   "peso_ton": 12.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50434": {
+   "pagador": "RONDELLI COMERCIO E TRANSPORTE LTDA",
+   "grupo": "Grupo Rondeli",
+   "peso_ton": 1.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50435": {
+   "pagador": "RONDELLI COMERCIO E TRANSPORTE LTDA",
+   "grupo": "Grupo Rondeli",
+   "peso_ton": 1.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50436": {
+   "pagador": "RONDELLI COMERCIO E TRANSPORTE LTDA",
+   "grupo": "Grupo Rondeli",
+   "peso_ton": 0.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50453": {
+   "pagador": "GV DO BRASIL INDUSTRIA E COMERCIO DE ACO LTDA",
+   "grupo": "Grupo Simec",
+   "peso_ton": 34.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50456": {
+   "pagador": "SPE CAPITAO PEDRO AFONSO EMPREENDIMENTO IMOBILIARIO LTDA",
+   "grupo": "Grupo Capitão Pedro",
+   "peso_ton": 17.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 2,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50418": {
+   "pagador": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "grupo": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50437": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 2.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50438": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 2.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50439": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 2.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50440": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 1.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50441": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 0.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50442": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 1.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50443": {
+   "pagador": "RONDELLI COMERCIO E TRANSPORTE LTDA",
+   "grupo": "Grupo Rondeli",
+   "peso_ton": 1.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50444": {
+   "pagador": "RONDELLI COMERCIO E TRANSPORTE LTDA",
+   "grupo": "Grupo Rondeli",
+   "peso_ton": 2.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50452": {
+   "pagador": "LIPPAUS LOGISTICA LTDA",
+   "grupo": "Grupo Lippaus",
+   "peso_ton": 30.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50458": {
+   "pagador": "METTA INDUSTRIA EM SOLUCOES AMBIENTAIS LTDA",
+   "grupo": "METTA INDUSTRIA EM SOLUCOES AMBIENTAIS LTDA",
+   "peso_ton": 30.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50459": {
+   "pagador": "ESTUDIO UBUNTU ARQUITETURA E DESIGN LTDA",
+   "grupo": "Grupo Estudio Ubuntu Eng",
+   "peso_ton": 0.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50460": {
+   "pagador": "ECTX S/A - EUCATEX",
+   "grupo": "Grupo Eucatex",
+   "peso_ton": 34.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50461": {
+   "pagador": "NEXUS PRINT",
+   "grupo": "Grupo Nexus",
+   "peso_ton": 25.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50467": {
+   "pagador": "USINA FORTALEZA",
+   "grupo": "Grupo Usina Fortaleza",
+   "peso_ton": 38.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 3,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50412": {
+   "pagador": "CROMEX - BA",
+   "grupo": "Grupo Cromex",
+   "peso_ton": 30.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50417": {
+   "pagador": "IMERYS DO BRASIL - MOGI",
+   "grupo": "Grupo Imerys",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50445": {
+   "pagador": "GENERAL POLIMERICOS",
+   "grupo": "Grupo General",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50457": {
+   "pagador": "MASTERGRAF COMERCIO DE REVESTIMENTO LTDA",
+   "grupo": "Grupo Mastergraf",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50462": {
+   "pagador": "NEXUS PRINT",
+   "grupo": "Grupo Nexus",
+   "peso_ton": 25.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50466": {
+   "pagador": "DRIFT COMERCIO DE ALIMENTOS S/A",
+   "grupo": "Grupo Carone",
+   "peso_ton": 1.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50496": {
+   "pagador": "DRIFT COMERCIO DE ALIMENTOS S A.",
+   "grupo": "Grupo Carone",
+   "peso_ton": 3.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50497": {
+   "pagador": "DRIFT COMERCIO DE ALIMENTOS S/A.",
+   "grupo": "Grupo Carone",
+   "peso_ton": 0.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50505": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 2.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50506": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 0.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50507": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 1.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50508": {
+   "pagador": "OSVALDO PERIM SUPERMERCADOS LTDA",
+   "grupo": "Grupo Perim",
+   "peso_ton": 2.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 4,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50446": {
+   "pagador": "GENERAL POLIMERICOS",
+   "grupo": "Grupo General",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50498": {
+   "pagador": "IMERYS DO BRASIL - MOGI",
+   "grupo": "Grupo Imerys",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50504": {
+   "pagador": "MG PASTORE - MPB",
+   "grupo": "Grupo Mg Pastore",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50509": {
+   "pagador": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "grupo": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50520": {
+   "pagador": "GV DO BRASIL INDUSTRIA E COMERCIO DE ACO LTDA",
+   "grupo": "Grupo Simec",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 7,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50463": {
+   "pagador": "R&S CALCADOS",
+   "grupo": "Grupo R&S Calcados",
+   "peso_ton": 30.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50429": {
+   "pagador": "NINE INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA",
+   "grupo": "Grupo Nine",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50451": {
+   "pagador": "TECNOPERFIL",
+   "grupo": "Grupo Tecnoperfil",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50464": {
+   "pagador": "R&S CALCADOS",
+   "grupo": "Grupo R&S Calcados",
+   "peso_ton": 30.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50515": {
+   "pagador": "USINA FORTALEZA IND E COM DE MASSA FINA LTDA",
+   "grupo": "Grupo Usina Fortaleza",
+   "peso_ton": 38.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50516": {
+   "pagador": "LEV TERMOPLASTICOS",
+   "grupo": "Grupo Lev",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50519": {
+   "pagador": "CIPATEX",
+   "grupo": "Grupo Cipatex",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50521": {
+   "pagador": "GV DO BRASIL INDUSTRIA E COMERCIO DE ACO LTDA",
+   "grupo": "Grupo Simec",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50522": {
+   "pagador": "ELIT INDUSTRIA DE TINTAS  E REVESTIMENTOS LTDA",
+   "grupo": "Grupo Elit",
+   "peso_ton": 34.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50526": {
+   "pagador": "NA LOG TRANSPORTES EIRELI ME",
+   "grupo": "Grupo Na Log",
+   "peso_ton": 25.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "EM ANDAMENTO"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50415": {
+   "pagador": "EFTEC",
+   "grupo": "Grupo Eftec",
+   "peso_ton": 27.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 8,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50419": {
+   "pagador": "PROQUITEC IND. DE PRODUTOS QUIMICOS E REP. COM. S.A",
+   "grupo": "Grupo Proquitec",
+   "peso_ton": 17.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 9,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50420": {
+   "pagador": "PROQUITEC IND. DE PRODUTOS QUIMICOS E REP. COM. S.A",
+   "grupo": "Grupo Proquitec",
+   "peso_ton": 17.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 9,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50447": {
+   "pagador": "GENERAL POLIMERICOS",
+   "grupo": "Grupo General",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 9,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50455": {
+   "pagador": "FORTLEV BA",
+   "grupo": "Grupo Fortlev",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 9,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50465": {
+   "pagador": "COFLEX INDUSTRIA E COMERCIO DE PLASTICOS LTDA",
+   "grupo": "Grupo Coflex",
+   "peso_ton": 18.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 9,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50503": {
+   "pagador": "IMERYS DO BRASIL - MOGI",
+   "grupo": "Grupo Imerys",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 9,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50423": {
+   "pagador": "KOLOR FLAKES - SP",
+   "grupo": "Grupo Kolor Flakes",
+   "peso_ton": 26.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 10,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50454": {
+   "pagador": "THOMPSON INDUSTRIA E COMERCIO DE CALCADOS",
+   "grupo": "Grupo Thompson",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 10,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50398": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 11,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50448": {
+   "pagador": "GENERAL POLIMERICOS",
+   "grupo": "Grupo General",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 11,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50499": {
+   "pagador": "IMERYS DO BRASIL - MOGI",
+   "grupo": "Grupo Imerys",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 11,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50510": {
+   "pagador": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "grupo": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 11,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50430": {
+   "pagador": "NINE INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA",
+   "grupo": "Grupo Nine",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 14,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50449": {
+   "pagador": "GENERAL POLIMERICOS",
+   "grupo": "Grupo General",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 14,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50500": {
+   "pagador": "IMERYS DO BRASIL - MOGI",
+   "grupo": "Grupo Imerys",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 14,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50513": {
+   "pagador": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "grupo": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 14,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50399": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 15,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50450": {
+   "pagador": "GENERAL POLIMERICOS",
+   "grupo": "Grupo General",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 15,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50400": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 16,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50501": {
+   "pagador": "IMERYS DO BRASIL - MOGI",
+   "grupo": "Grupo Imerys",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 16,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50512": {
+   "pagador": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "grupo": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 16,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50413": {
+   "pagador": "CROMEX - BA",
+   "grupo": "Grupo Cromex",
+   "peso_ton": 30.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 17,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50401": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 18,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50502": {
+   "pagador": "IMERYS DO BRASIL - MOGI",
+   "grupo": "Grupo Imerys",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 18,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50511": {
+   "pagador": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "grupo": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 18,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50425": {
+   "pagador": "PROCOLOR - COTIA MPB",
+   "grupo": "Grupo Procolor",
+   "peso_ton": 15.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 21,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50426": {
+   "pagador": "PROCOLOR - COTIA MPB",
+   "grupo": "Grupo Procolor",
+   "peso_ton": 15.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 21,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50428": {
+   "pagador": "NINE INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA",
+   "grupo": "Grupo Nine",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 21,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50514": {
+   "pagador": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "grupo": "ORIONTE COMERCIO DE TERMOPLASTICOS LTDA",
+   "peso_ton": 36.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 21,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50402": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 23,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50431": {
+   "pagador": "NINE INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA",
+   "grupo": "Grupo Nine",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 28,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50421": {
+   "pagador": "KOLOR FLAKES - SP",
+   "grupo": "Grupo Kolor Flakes",
+   "peso_ton": 15.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 29,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50422": {
+   "pagador": "KOLOR FLAKES - SP",
+   "grupo": "Grupo Kolor Flakes",
+   "peso_ton": 18.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 29,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50403": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2026,
+    "mes": 12
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2026,
+    "mes": 12,
+    "dia": 30,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50427": {
+   "pagador": "NINE INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA",
+   "grupo": "Grupo Nine",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 4,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50495": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 4,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50404": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 5,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50517": {
+   "pagador": "EFTEC",
+   "grupo": "Grupo Eftec",
+   "peso_ton": 26.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 6,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50523": {
+   "pagador": "SOPREMA LTDA",
+   "grupo": "Grupo Soprema",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 7,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50405": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 8,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50525": {
+   "pagador": "NATRIELLI QUIMICA",
+   "grupo": "Grupo Natrielli",
+   "peso_ton": 14.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 8,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50468": {
+   "pagador": "BESTSEAL",
+   "grupo": "Grupo BestSeal",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 11,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50492": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 11,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50410": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 12,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50518": {
+   "pagador": "EFTEC",
+   "grupo": "Grupo Eftec",
+   "peso_ton": 26.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 12,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50409": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 15,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50469": {
+   "pagador": "BESTSEAL",
+   "grupo": "Grupo BestSeal",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 15,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50524": {
+   "pagador": "SOPREMA - Cesário Lange",
+   "grupo": "Grupo Soprema",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 15,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50487": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 18,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50408": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 19,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50470": {
+   "pagador": "BESTSEAL",
+   "grupo": "Grupo BestSeal",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 20,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50407": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 22,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50476": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 25,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50406": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 26,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50471": {
+   "pagador": "BESTSEAL",
+   "grupo": "Grupo BestSeal",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 27,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50397": {
+   "pagador": "CARTINT FILIAL",
+   "grupo": "Grupo Cartint",
+   "peso_ton": 32.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 1
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 29,
+    "situacao": "POSTERGADA ( NÃO INICIADA )"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50474": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 2
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 2,
+    "dia": 1,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50472": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 2
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 2,
+    "dia": 10,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50416": {
+   "pagador": "MINERIOS OURO BRANCO LT",
+   "grupo": "Grupo Minerios",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 2
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 2,
+    "dia": 12,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50473": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 2
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 2,
+    "dia": 15,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50475": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 2
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 2,
+    "dia": 22,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50478": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 3
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 3,
+    "dia": 1,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50477": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 3
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 3,
+    "dia": 8,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50481": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 3
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 3,
+    "dia": 15,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50482": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 3
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 3,
+    "dia": 22,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50479": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 4
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 4,
+    "dia": 5,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50483": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 4
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 4,
+    "dia": 12,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50484": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 4
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 4,
+    "dia": 19,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50485": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 4
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 4,
+    "dia": 26,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50486": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 5
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 5,
+    "dia": 3,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50488": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 5
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 5,
+    "dia": 10,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50489": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 5
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 5,
+    "dia": 17,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50490": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 5
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 5,
+    "dia": 24,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50480": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 6
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 6,
+    "dia": 7,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50491": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 6
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 6,
+    "dia": 14,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50493": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 6
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 6,
+    "dia": 21,
+    "situacao": "NÃO INICIADA"
+   },
+   "historico_postergacoes": [],
+   "saiu_do_pipeline_em": null,
+   "situacao_na_saida": null
+  },
+  "50494": {
+   "pagador": "MINER SAN COM.REPRES.PROD.MINERAIS LTDA",
+   "grupo": "Grupo Miner San",
+   "peso_ton": 33.0,
+   "primeiro_visto_em": "2026-12-08",
+   "primeira_posicao": {
+    "ano": 2027,
+    "mes": 6
+   },
+   "rastreamento_desde": "2026-12-08",
+   "posicao_atual": {
+    "ano": 2027,
+    "mes": 6,
+    "dia": 28,
     "situacao": "NÃO INICIADA"
    },
    "historico_postergacoes": [],
