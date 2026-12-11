@@ -58,6 +58,7 @@ details{background:var(--card);border:1px solid var(--line);border-radius:12px;p
 .xa{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.xn{background:var(--navy);color:#fff;width:24px;height:24px;border-radius:50%;text-align:center;font-weight:700;line-height:24px;flex:none}.xt1{font-weight:700;color:var(--navy);margin-bottom:2px}
 @media(max-width:900px){.xtiles,.xdg,.xtwo{grid-template-columns:1fr}}
 @media print{html,body{height:auto!important;display:block!important}.pane,#v-ret{height:auto!important;overflow:visible!important;flex:none!important}.top,.filters,.btn{display:none!important}.xs{break-inside:auto}.card,.xtile,.xa,.xtwo>.card{break-inside:avoid}.xtwo,.xdg{display:block}.xdg>.card,.xtwo>.card{margin-bottom:10px}.wrap{max-width:none}}
+.xtw{overflow-x:auto}.xtw table{width:100%}
 </style></head><body>
 
 <div class="top"><div class="logo">FATRAN</div><button data-p="com" class="on">PAINEL COMERCIAL</button><button data-p="ret">RETENÇÃO E AQUISIÇÃO</button><button data-p="exp">EXPANSÃO</button></div>
@@ -325,6 +326,41 @@ function exTrend(ser){const W=640,H=150,m={l:6,r:6,t:20,b:24},iw=W-m.l-m.r,ih=H-
   return h+'</svg>'}
 function exDelta(a,b,bad,fmt){if(b==null)return '';const d=a-b;if(Math.abs(d)<0.5)return '<span class="xd">igual ao mês anterior</span>';const up=d>0,pior=bad?up:!up;
   return '<span class="xd" style="color:'+(pior?'var(--bad)':'var(--ok)')+'">'+(up?'▲ ':'▼ ')+fmt(Math.abs(d))+' vs. mês anterior</span>'}
+
+function exTop5(M){const cm=CM[S.op]||CM[''],v=[];let t=0;for(const cs in cm){const c=+cs,a=ATTR[c];if(S.cli!==''&&c!==S.cli)continue;if(S.seg!==''&&a.s!==+S.seg)continue;if(S.vend!==''&&a.v!==+S.vend)continue;const x=cm[c].get(M);if(x&&x[0]>0){v.push(x[0]);t+=x[0]}}
+  v.sort((a,b)=>b-a);return t?v.slice(0,5).reduce((s,x)=>s+x,0)/t:null}
+function exCmp(Y,yr,M){
+  const per=yr?'jan a '+MN[M%12]+'/'+Math.floor(M/12)+' contra jan a '+MN[M%12]+'/'+(Math.floor(M/12)-1):lab(M)+' contra '+lab(M-12);
+  if(!Y)return '<div class="xs"><h3>Comparativo com o ano anterior</h3><p class="note">Não há dados suficientes para afirmar isso: o período do ano anterior não pôde ser calculado.</p></div>';
+  const IMPMIN=2026*12,semCan=(yr?(S.yr-1)*12:M-12)<IMPMIN;
+  const fb=v=>brlc(v),fn=v=>nf(v),ft=v=>nf(v)+' t',fp=v=>nf(v*100,1)+'%';
+  const t5a=exTop5(M),t5y=exTop5(M-12);
+  // bad: 1 = subir e ruim, 0 = subir e bom
+  const rows=[
+   ['Faturado no mês de referência',R.actual,Y.actual,fb,0],
+   ['Clientes novos (quantidade)',R.nov.length,Y.nov.length,fn,0],
+   ['Clientes novos (R$ faturados)',R.sN,Y.sN,fb,0],
+   ['Perdidos, 60 dias ou mais (clientes)',R.per.length,Y.per.length,fn,1],
+   ['Perdidos (R$ por mês)',R.sP,Y.sP,fb,1],
+   ['Reduziram o consumo (clientes)',R.red.length,Y.red.length,fn,1],
+   ['Reduziram o consumo (R$ por mês)',R.sR,Y.sR,fb,1],
+   ['Cancelamentos (t)',R.tC,semCan?null:Y.tC,ft,1],
+   ['Toneladas terceirizadas',R.tT[1],Y.tT[1],ft,2],
+   ['Margem da terceirização',R.mgT,Y.mgT,fp,0],
+   ['Concentração: 5 maiores clientes no faturamento do mês',t5a,t5y,fp,1]];
+  let better=[],worse=[];
+  let h='<div class="xs"><h3>Comparativo com o mesmo período do ano anterior</h3><p class="note" style="margin:0 0 8px">'+per+'. Mesmas regras e filtros nos dois períodos. Vendedor e segmento do cliente seguem a data de cada período.</p><div class="xtw"><table><tr><th>Indicador</th><th class="num">Atual</th><th class="num">Ano anterior</th><th class="num">Variação</th></tr>';
+  rows.forEach(r=>{const a=r[1],b=r[2];let v='-',cl='';
+    if(a==null||b==null||(b===0&&a===0))v=b==null?'sem dados':'-';
+    else{const dlt=a-b,pc=b!==0?dlt/Math.abs(b):null;const up=dlt>0;const bad=r[4]===2?null:(r[4]===1?up:!up);
+      if(Math.abs(dlt)<1e-9){v='igual'}else{v=(up?'▲ ':'▼ ')+(r[3]===fp?nf(Math.abs(dlt)*100,1)+' p.p.':(pc==null?r[3](Math.abs(dlt)):nf(Math.abs(pc)*100)+'%'));
+        if(bad!==null){cl=bad?'var(--bad)':'var(--ok)';(bad?worse:better).push([r[0],pc==null?0:Math.abs(pc)])}}}
+    h+='<tr><td>'+r[0]+'</td><td class="num">'+(a==null?'-':r[3](a))+'</td><td class="num">'+(b==null?'sem dados':r[3](b))+'</td><td class="num" style="color:'+(cl||'inherit')+';font-weight:700">'+v+'</td></tr>'});
+  h+='</table></div>';
+  worse.sort((x,y)=>y[1]-x[1]);better.sort((x,y)=>y[1]-x[1]);
+  h+='<p class="lead" style="margin-top:10px">'+(worse.length?'Pior que o ano anterior: <b>'+worse.slice(0,3).map(x=>x[0]).join('; ')+'</b>. ':'')+(better.length?'Melhor: <b>'+better.slice(0,3).map(x=>x[0]).join('; ')+'</b>. ':'')+'</p>';
+  if(semCan)h+='<p class="note">Cancelamentos: a aba IMPLANTADOS só existe a partir de jan/2026, então não há dados suficientes para comparar com o ano anterior.</p>';
+  return h+'</div>'}
 function exFiltros(){const dm=DATA.dims,o=[];if(S.op!=='')o.push(S.op==='0'?'frota própria':'subcontratação');if(S.seg!=='')o.push('segmento '+dm.segmentos[+S.seg]);if(S.vend!=='')o.push('vendedor '+sh(dm.vendedores[+S.vend]));if(S.cli!=='')o.push('cliente '+dm.clientes[S.cli]);if(S.band!=='')o.push('faixa '+FXL[S.band]);return o.length?o.join(', '):'nenhum (carteira inteira)'}
 function exec(){
   const dm=DATA.dims,M=S.mes,yr=S.yr!=null;
@@ -332,6 +368,7 @@ function exec(){
   const parc=M===MAXM&&PARCIAL;
   let P=null;
   if(!yr){const sM=S.mes,sA=ATTR,sR=R,sC=CL;try{S.mes=M-1;ATTR=buildAttr(M-1);compute();P=R}catch(e){P=null}S.mes=sM;ATTR=sA;R=sR;CL=sC}
+  let Y=null;{const sM=S.mes,sY=S.yr,sA=ATTR,sR=R,sC=CL;try{S.yr=yr?S.yr-1:null;S.mes=M-12;ATTR=buildAttr(S.mes);compute();Y=R}catch(e){Y=null}S.mes=sM;S.yr=sY;ATTR=sA;R=sR;CL=sC}
   const d=R.actual-R.refAll,dp=R.refAll?d/R.refAll:0,res=R.actual-(R.refAll-R.sPw-R.sR+R.novM);
   const drivers=[['clientes que pararam de comprar há 60 dias ou mais',-R.sPw],['clientes que reduziram o consumo',-R.sR],['clientes novos',R.novM],['oscilação dos demais clientes',res]];
   const worst=drivers.filter(x=>x[1]<0).sort((a,b)=>a[1]-b[1])[0],best=drivers.filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1])[0];
@@ -353,6 +390,7 @@ function exec(){
     ['Saldo líquido da carteira',brlc(net),'novos menos perdidos menos queda, por mês '+exDelta(net,P?(P.novM-P.sPw-P.sR):null,false,fb),net<0?'r':'g']];
   H+='<div class="xtiles">'+tiles.map(t=>'<div class="xtile '+t[3]+'"><div class="l">'+t[0]+'</div><div class="v">'+t[1]+'</div><div class="s">'+t[2]+'</div></div>').join('')+'</div>';
   H+='<div class="xtwo"><div class="card"><h3>Faturamento dos últimos 12 meses</h3><p class="sub">Barra dourada é o mês de referência.</p>'+exTrend(exSeries())+'</div><div class="card"><h3>Ponte da receita mensal</h3><p class="sub">'+esc($('#wfSub').textContent)+'</p>'+$('#wf').innerHTML+'</div></div></div>';
+  H+=exCmp(Y,yr,M);
   // 2 por que
   const c=[];
   if(R.per.length){const t3=R.per.slice(0,3),gv=grp(R.per,'ref',x=>nmv(x.v)),gs=grp(R.per,'ref',x=>dm.segmentos[x.s]),hot=R.per.filter(x=>x.days<90),hotV=hot.reduce((s,x)=>s+x.ref,0);
