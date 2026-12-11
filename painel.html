@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Painel Comercial — Fatran</title>
+<title>Painel Comercial</title>
 <script src="https://cdn.jsdelivr.net/npm/pako@2.1.0/dist/pako.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.0/dist/chart.umd.js" integrity="sha384-iU8HYtnGQ8Cy4zl7gbNMOhsDTTKX02BTXptVP/vqAWIaTfM7isw76iyZCsjL2eVi" crossorigin="anonymous"></script>
 <style>
@@ -90,8 +90,8 @@
   .filters .reset:hover{opacity:.85;}
 
   /* Bloco 2 - KPIs */
-  .kpi-row{display:grid; grid-template-columns:repeat(7,1fr); gap:12px; margin-bottom:16px;}
-  @media (max-width:1100px){ .kpi-row{grid-template-columns:repeat(4,1fr);} }
+  .kpi-row{display:grid; grid-template-columns:repeat(6,1fr); gap:12px; margin-bottom:16px;}
+  @media (max-width:1100px){ .kpi-row{grid-template-columns:repeat(3,1fr);} }
   @media (max-width:600px){ .kpi-row{grid-template-columns:repeat(2,1fr);} }
   .kpi{
     background:var(--card); border-radius:8px; padding:8px 12px; border:1px solid #E4E8EC;
@@ -291,7 +291,7 @@
 <body>
 <div class="wrap">
   <div class="titlebar">
-    <h1>PAINEL COMERCIAL — FATRAN</h1>
+    <h1>PAINEL COMERCIAL</h1>
     <div style="display:flex; align-items:center; gap:10px;">
       <button type="button" id="btnTour" class="tour-btn">🧭 Tour guiado</button>
       <div class="meta" id="metaBox"></div>
@@ -1780,6 +1780,9 @@ function render(){
       : (duInfo.decorridos<MIN_DIAS_FORECAST ? duInfo.decorridos+' de '+duInfo.total+' dias úteis · amostra pequena, aguardando mais dados'
         : 'ritmo atual: '+duInfo.decorridos+' de '+duInfo.total+' dias úteis · base Cachoeiro de Itapemirim/ES + feriados nacionais'));
 
+  let pagoT=0,tonT=0,fatT=0;
+  for(const r of cur){ if(r[F.FROTA]===TERC_IDX){ pagoT+=r[F.PAGO]; tonT+=r[F.TON]; fatT+=r[F.FAT]; } }
+  const tkCob = tons? fat/tons : null, tkPago = tonT? pagoT/tonT : null, tkCobT = tonT? fatT/tonT : null;
   const kpis = [
     {label:'Meta', value: metaRs==null?'—':brl(metaRs),
       hint: !metaInfo.achados ? 'sem meta cadastrada' : metaInfo.achados<metaInfo.solicitados ? 'meta parcial' : 'fonte: planilha de metas',
@@ -1788,7 +1791,7 @@ function render(){
         : 'fonte: Controle de Metas.xlsx'},
     {label:(SEL.meses.size===0?'Faturamento no ano': SEL.meses.size===1?'Faturamento no mês':'Faturamento no período'), value:brl(fat)},
     {label:'Gap vs. Meta', value: gapMetaRs==null?'—':brl(gapMetaRs), cls: gapMetaRs==null?'':(gapMetaRs>0?'down':'up'),
-      hint: gapMetaRs==null?'':(gapMetaRs>0?'abaixo da meta':'acima da meta'),
+      hint: gapMetaRs==null?'':((gapMetaRs>0?'abaixo da meta':'acima da meta')+(tkCob?' · ~'+ton(Math.round(Math.abs(gapMetaRs)/tkCob))+' ao ticket atual':'')),
       title: gapMetaRs==null?'':'Meta ('+brl(metaRs)+') − Realizado ('+brl(fat)+') · positivo = abaixo da meta'},
     {label:(forecastInfo && forecastInfo.congelado)?'Projeção de fechamento (forecast congelado)':'Projeção de fechamento (ritmo)',
       value: forecastRs==null? (projAtual==null?'—':brl(projAtual)) : brl(forecastRs),
@@ -1803,7 +1806,9 @@ function render(){
       title: (forecastRs==null||projAtual==null)?'': (forecastInfo&&forecastInfo.congelado
         ? 'Garantido ('+brl(projAtual)+') − Forecast congelado ('+brl(forecastRs)+') · em período fechado, aproxima o erro do modelo'
         : 'Forecast ('+brl(forecastRs)+') − Garantido ('+brl(projAtual)+') · quanto de faturamento ainda precisa ser implantado para o mês fechar no ritmo atual. Não é erro: o pipeline só enxerga o que já foi programado.')},
-    {label:'Ticket médio (R$/ton)', value: tons? brl(fat/tons):'—', hint: ton(tons), title: 'Faturamento ÷ Volume · volume do período: '+ton(tons)},
+    {label:'Ticket médio cobrado (R$/ton)', value: tkCob==null?'—':brl(tkCob), hint: ton(tons)+' faturadas', title: 'Faturamento líquido ÷ volume do período (toda a operação) · volume: '+ton(tons)},
+    {label:'Ticket médio pago (R$/ton)', value: tkPago==null?'—':brl(tkPago), hint: tonT? 'frota terceira · '+ton(tonT) : 'sem frota terceira no período', title: 'Frete pago ao terceiro ÷ toneladas das cargas de frota terceirizada do período (mesma regra de Ticket/Ton 3º das tabelas)'},
+    {label:'Spread cobrado − pago (R$/ton)', value: (tkCobT==null||tkPago==null)?'—':brl(tkCobT-tkPago), cls: (tkCobT==null||tkPago==null)?'':((tkCobT-tkPago)>=0?'up':'down'), hint: tkCobT==null?'':('frota terceira · cobrado '+brl(tkCobT)+' · margem '+(fatT?pct((fatT-pagoT)/fatT).replace('+',''):'—')), title: 'Ticket cobrado das cargas de frota terceira menos o ticket pago ao terceiro, por tonelada'},
     {label:'vs mesmo período '+(anoCompVal()), value: yoy==null?'—':pct(yoy), cls: yoy==null?'':(yoy>=0?'up':'down'), hint: fatLY? brl(fatLY)+' em '+(anoCompVal()):'sem base'},
     {label:'vs mês anterior', value: mom==null?'—':pct(mom), cls: mom==null?'':(mom>=0?'up':'down'), hint: SEL.meses.size!==1?'selec. 1 mês':''},
     {label:'Acumulado no ano', value:brl(ytd), hint:'jan a '+MESES[maxMesSel-1]+'/'+SEL.ano},
