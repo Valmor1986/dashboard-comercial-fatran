@@ -40,10 +40,25 @@ tr.tot td{font-weight:700;background:#F0F3F6;position:sticky;bottom:0}
 .dg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:8px}
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}summary{cursor:pointer;font-weight:700;color:var(--navy)}
 .seg{display:inline-flex;border:1px solid #CFD6DD;border-radius:8px;overflow:hidden}.seg span{padding:4px 10px;cursor:pointer;font-size:12px;font-weight:700;color:var(--navy)}.seg span.on{background:var(--navy);color:#fff}
-.resumo .filters,.resumo .tabs,.resumo .tw,.resumo .detail,.resumo details,.resumo .opts{display:none}
+.resumo #kp,.resumo #rowTop,.resumo #panel,.resumo .tabs,.resumo .tw,.resumo .detail,.resumo details,.resumo .opts{display:none}
 @media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.two,.dg{grid-template-columns:1fr}}
 @media print{.rasc,.top,.filters,.tabs,.opts,.btn{display:none!important}.pane{display:none!important}#v-ret{display:block!important;overflow:visible}body{display:block}}
-.chip{display:inline-block;padding:6px 11px;border:1px solid var(--line);border-radius:16px;background:#fff;font-size:12px;cursor:pointer;margin:0 6px 6px 0}.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}</style></head><body>
+.chip{display:inline-block;padding:6px 11px;border:1px solid var(--line);border-radius:16px;background:#fff;font-size:12px;cursor:pointer;margin:0 6px 6px 0}.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}.resumo .filters{display:flex}
+#exec{display:none}.resumo #exec{display:block}
+.ex .xhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:12px}
+.xs{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}.xs h3{color:var(--navy);margin:0 0 8px;font-size:16px}
+.lead{font-size:14.5px;line-height:1.6;margin:0 0 12px}
+.xtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.xtile{border:1px solid var(--line);border-top:4px solid var(--steel);border-radius:10px;padding:10px;background:#fff}.xtile.r{border-top-color:var(--bad)}.xtile.g{border-top-color:var(--ok)}.xtile.y{border-top-color:var(--bronze)}
+.xtile .l{font-size:10.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);font-weight:700}.xtile .v{font-size:22px;font-weight:700;color:var(--navy);margin-top:2px}.xtile .s{font-size:11.5px;color:var(--muted);margin-top:2px}.xd{display:block;font-weight:700;margin-top:2px}
+.xtwo{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}.xdg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.xb .xr{display:grid;grid-template-columns:44% 1fr auto;gap:6px;align-items:center;font-size:12px;margin:5px 0}.xb .xl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xtk{background:#EEF1F4;height:10px;border-radius:5px;display:block}.xtk i{display:block;height:10px;border-radius:5px}
+.xl2{padding-left:18px;line-height:1.6;font-size:13.5px;margin:0}.xl2 li{margin-bottom:9px}
+.xa{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.xn{background:var(--navy);color:#fff;width:24px;height:24px;border-radius:50%;text-align:center;font-weight:700;line-height:24px;flex:none}.xt1{font-weight:700;color:var(--navy);margin-bottom:2px}
+@media(max-width:900px){.xtiles,.xdg,.xtwo{grid-template-columns:1fr}}
+@media print{.top,.filters,.btn{display:none!important}.xs,.card{break-inside:avoid}}
+</style></head><body>
 
 <div class="top"><div class="logo">FATRAN</div><button data-p="com" class="on">Comercial</button><button data-p="ret">Retenção e Aquisição</button><button data-p="exp">Expansão</button></div>
 <div class="pane on" id="v-com"><iframe id="fCom" title="Painel Comercial"></iframe></div>
@@ -56,20 +71,21 @@ details{background:var(--card);border:1px solid var(--line);border-radius:12px;p
 <div class="f"><label for="fBand">Tempo sem comprar</label><select id="fBand"><option value="">Todos (60 a 179 dias)</option><option value="0">Até 30 dias</option><option value="31">31 a 59 dias</option><option value="60">60 a 90 dias</option><option value="91">91 a 120 dias</option><option value="121">121 a 179 dias</option><option value="180">Acima de 180 dias (inativos)</option><option value="saz">Sazonais</option></select></div>
 <div class="f"><label for="fVend">Vendedor</label><select id="fVend"></select></div>
 <div class="f"><label for="fCli">Cliente</label><input id="fCli" list="cliL" placeholder="Digite para buscar"><datalist id="cliL"></datalist></div>
-<button class="btn l" id="bClr" type="button">Limpar</button><span style="flex:1"></span><button class="btn" id="bRes" type="button">Resumo para diretoria</button>
+<button class="btn l" id="bClr" type="button">Remover filtros</button><span style="flex:1"></span><button class="btn" id="bRes" type="button">Resumo para diretoria</button>
 </div>
 <div class="kpis" id="kp"></div>
-<div class="two"><div class="card"><h3>Ponte da receita mensal</h3><p class="sub" id="wfSub"></p><div id="wf"></div></div>
+<div id="exec"></div>
+<div class="two" id="rowTop"><div class="card"><h3>Ponte da receita mensal</h3><p class="sub" id="wfSub"></p><div id="wf"></div></div>
 <div class="card"><h3>Quem concentra o risco</h3><div class="opts" style="margin:0 0 6px"><span class="seg" id="gseg"><span data-g="v" class="on">Vendedor</span><span data-g="s">Segmento</span></span></div><div id="vd"></div></div></div>
 <div class="tabs" id="tabs"></div><div class="panel" id="panel"></div>
 <details><summary>Definições (as mesmas regras do painel Comercial)</summary><ul class="note">
-<li><b>Mês de análise:</b> mês escolhido no filtro. Se for o mês corrente, ele está parcial e os números de novos e perdidos podem mudar até o fechamento.</li>
+<li><b>Mês de análise:</b> mês escolhido no filtro. Em <b>Ano inteiro</b> o período vai de janeiro ao último mês fechado; perdidos, queda e a ponte valem para o último mês do período, e novos, cancelamentos e terceiros somam o ano todo. Se for o mês corrente, ele está parcial e os números de novos e perdidos podem mudar até o fechamento.</li>
 <li><b>Novo:</b> primeira compra da história do cliente no mês escolhido.</li>
 <li><b>Sem comprar (perdido):</b> dias desde a última compra até a data de referência (fim do mês escolhido, ou a data de corte do faturamento). Faixas: 60 a 89, 90 a 119, 120 a 179 e Inativo (180 dias ou mais, até 24 meses sem comprar). Valor: média mensal dos 12 meses até a última compra.</li><li><b>Sazonal:</b> cliente que, em pelo menos 1 dos 4 anos anteriores, teve a mesma pausa na mesma época do ano (ativo antes, sem compra na janela, voltou em até 120 dias). Sai da conta principal e fica em categoria própria.</li>
 <li><b>Reduziu consumo:</b> média dos 3 últimos meses (até o mês escolhido) contra a média dos 12 meses anteriores a eles. Queda mínima de 10, 20 ou 30% e base mínima escolhidas na aba. Quem já está parado há 60+ dias aparece só em Sem comprar.</li>
 <li><b>Cancelado:</b> toneladas canceladas na aba IMPLANTADOS no mês escolhido, vezes o ticket médio histórico do cliente (estimativa, não receita). Respeita mês, segmento, vendedor e cliente. Não tem frota, então não respeita o filtro de Operação.</li>
 <li><b>Cliente / Grupo:</b> o cliente é o tomador do serviço (pagador, CIF ou FOB), agrupado pelo grupo cadastrado na base. <b>Vendedor do cliente:</b> o do último CT-e emitido até o fim do mês escolhido, sem rateio. <b>Segmento:</b> o que mais faturou do cliente nos 12 meses até o mês escolhido.</li>
-<li><b>Segmento FROTA (Subcontratação):</b> aparece somente na aba Subcontratação e é retirado de todas as outras abas, dos cartões, da ponte e dos cancelamentos. Aba Terceirização: CT-es de frota terceira dos demais segmentos, por cliente ou por transportadora.</li><li><b>Representatividade do terceiro (Terceirização, por transportadora):</b> CT-es e faturamento dele sobre o total da operação no mês (todas as frotas, sem FROTA); CT-es por cliente contra a média da operação; maior dependência = cliente em que ele tem maior parte dos CT-es (ex.: 1 de 5). Sinal: Rever, Observar ou Manter conforme margem contra a média da terceirização e participação de 2%.</li><li><b>Substitutos:</b> a primeira emissão (CT-e de origem, citado na Observação do Substituto) é desconsiderada e vale somente o Substituto, com valor positivo. Se a origem não for localizada, o Substituto mantém o sinal negativo. Anulação continua como abatimento (valor negativo).</li></ul></details>
+<li><b>Segmento FROTA (Subcontratação):</b> aparece somente na aba Subcontratação e é retirado de todas as outras abas, dos cartões, da ponte e dos cancelamentos. Aba Terceirização: CT-es de frota terceira dos demais segmentos, por cliente ou por transportadora.</li><li><b>Terceiro (Terceirização, por transportadora):</b> controlado por <b>contrato</b> (número da CTRB; um contrato pode reunir vários CT-es) e ordenado por <b>tonelada embarcada</b>. Mostra contratos, toneladas, % da tonelagem da operação no período (todas as frotas, sem FROTA), faturamento, contratos por cliente e maior dependência (cliente em que ele tem maior parte dos contratos terceirizados, ex.: 1 de 5). Sem CTRB no CT-e, cada CT-e conta como um contrato. Sinal: Rever = margem abaixo da média da terceirização e menos de 2% da tonelagem; Observar = margem abaixo da média; Manter = igual ou acima.</li><li><b>Substitutos:</b> a primeira emissão (CT-e de origem, citado na Observação do Substituto) é desconsiderada e vale somente o Substituto, com valor positivo. Se a origem não for localizada, o Substituto mantém o sinal negativo. Anulação continua como abatimento (valor negativo).</li></ul></details>
 </div></div>
 <div class="pane" id="v-exp"><iframe id="fExp" title="Mapa de Expansão"></iframe></div>
 
@@ -98,7 +114,7 @@ const MN=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez
 const lab=m=>MN[m%12]+'/'+String(Math.floor(m/12)).slice(2);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const sh=s=>String(s).split(' ').slice(0,2).join(' ');
-const S={mes:null,op:'',seg:'',vend:'',cli:'',tab:'per',sel:null,gb:'v',minRed:0.1,baseRed:10000,minPer:0,fx:'',band:'',sv:'trp',sort:{},resumo:false};
+const S={yr:null,mes:null,op:'',seg:'',vend:'',cli:'',tab:'per',sel:null,gb:'v',minRed:0.1,baseRed:10000,minPer:0,fx:'',band:'',sv:'trp',sort:{},resumo:false};
 let FI=-2,ALLF=null,FRF=null,SUBF=null,CL={},CM={},ATTR=[],MAXM=0,CUT=0,PARCIAL=false,R=null;
 function buildCM(op){
   const D=DATA,F=D.facts,cm={};
@@ -118,6 +134,7 @@ function buildAttr(M){
   const top=o=>{let b=null,n=-Infinity;for(const k in o)if(o[k]>n){n=o[k];b=k}return +b};
   return dm.clientes.map((n,i)=>{const hs=s12[i]||ls[i];return {n,s:hs?top(hs):-1,v:lv[i]?top(lv[i]):-1}});
 }
+const LASTC=()=>PARCIAL?MAXM-1:MAXM;
 function initRet(){
   const D=DATA,dm=D.dims,F=D.facts;FI=dm.segmentos.indexOf('FROTA');
   let mx=0,mxd=0;for(const f of F){const mi=f[0]*12+f[1]-1;if(mi>mx){mx=mi;mxd=f[2]}else if(mi===mx&&f[2]>mxd)mxd=f[2]}
@@ -128,19 +145,20 @@ function initRet(){
   CM[''] = buildCM('');
   // filtros
   const meses=[];for(let m=2026*12;m<=mx;m++)meses.push(m);
-  $('#fMes').innerHTML=meses.slice().reverse().map(m=>'<option value="'+m+'">'+ML[m%12]+'/'+Math.floor(m/12)+(m===mx&&PARCIAL?' (parcial)':'')+'</option>').join('');
+  const yrs=[...new Set(meses.map(m=>Math.floor(m/12)))].reverse();
+  $('#fMes').innerHTML=yrs.map(y=>'<option value="Y'+y+'">Ano '+y+' inteiro (jan a '+MN[Math.min(y*12+11,PARCIAL?mx-1:mx)%12]+')</option>').join('')+meses.slice().reverse().map(m=>'<option value="'+m+'">'+ML[m%12]+'/'+Math.floor(m/12)+(m===mx&&PARCIAL?' (parcial)':'')+'</option>').join('');
   S.mes=PARCIAL?mx-1:mx;$('#fMes').value=S.mes;
   $('#fSeg').innerHTML='<option value="">Todos</option>'+dm.segmentos.map((s,i)=>(s==='N/D'||s==='FROTA')?'':'<option value="'+i+'">'+esc(s)+'</option>').join('');
   const vset=new Set();for(const f of F){if(f[9]!=null&&f[0]*12+f[1]-1>=mx-23)vset.add(f[4])}const vs=[...vset].sort((a,b)=>dm.vendedores[a].localeCompare(dm.vendedores[b]));
   $('#fVend').innerHTML='<option value="">Todos</option>'+vs.map(v=>'<option value="'+v+'">'+esc(dm.vendedores[v])+'</option>').join('');
   $('#cliL').innerHTML=dm.clientes.map(n=>'<option value="'+esc(n)+'">').join('');
-  $('#fMes').onchange=e=>{S.mes=+e.target.value;S.sel=null;ATTR=buildAttr(S.mes);rr()};
+  $('#fMes').onchange=e=>{const v=e.target.value;if(v[0]==='Y'){S.yr=+v.slice(1);S.mes=Math.min(S.yr*12+11,LASTC())}else{S.yr=null;S.mes=+v}S.sel=null;ATTR=buildAttr(S.mes);rr()};
   $('#fOp').onchange=e=>{S.op=e.target.value;S.sel=null;if(!CM[S.op])CM[S.op]=buildCM(S.op);rr()};
   $('#fSeg').onchange=e=>{S.seg=e.target.value;S.sel=null;rr()};
   $('#fBand').onchange=e=>{S.band=e.target.value;S.sel=null;rr()};
   $('#fVend').onchange=e=>{S.vend=e.target.value;S.sel=null;rr()};
   $('#fCli').oninput=e=>{const v=e.target.value;if(v===''){S.cli='';rr()}else{const i=dm.clientes.indexOf(v);if(i>=0){S.cli=i;rr()}}};
-  $('#bClr').onclick=()=>{S.op='';S.seg='';S.vend='';S.cli='';S.band='';S.sel=null;$('#fBand').value='';$('#fOp').value='';$('#fSeg').value='';$('#fVend').value='';$('#fCli').value='';rr()};
+  $('#bClr').onclick=()=>{S.op='';S.seg='';S.vend='';S.cli='';S.band='';S.sel=null;S.yr=null;S.mes=PARCIAL?MAXM-1:MAXM;S.minRed=0.1;S.baseRed=10000;S.minPer=0;S.sv='trp';ATTR=buildAttr(S.mes);$('#fMes').value=S.mes;$('#fBand').value='';$('#fOp').value='';$('#fSeg').value='';$('#fVend').value='';$('#fCli').value='';rr()};
   $('#bRes').onclick=()=>{S.resumo=!S.resumo;$('#retRoot').classList.toggle('resumo',S.resumo);$('#bRes').textContent=S.resumo?'Voltar ao painel':'Resumo para diretoria';rr()};
   document.querySelectorAll('#gseg span').forEach(e=>e.onclick=()=>{S.gb=e.dataset.g;document.querySelectorAll('#gseg span').forEach(x=>x.classList.toggle('on',x===e));vd()});
   rr();
@@ -159,7 +177,7 @@ const fxN=d=>d<=30?'0':d<=59?'31':d<=90?'60':d<=120?'91':d<=179?'121':'180';
 const FXL={'0':'Até 30 dias','31':'31 a 59 dias','60':'60 a 90 dias','91':'91 a 120 dias','121':'121 a 179 dias','180':'Acima de 180 dias (inativos)','saz':'Sazonais'};
 const dstr=o=>{const d=new Date(o*864e5);return String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+d.getUTCFullYear()};
 function compute(){
-  const D=DATA,dm=D.dims,M=S.mes,cm=CM[S.op]||(CM[S.op]=buildCM(S.op));
+  const D=DATA,dm=D.dims,M=S.mes,m0=S.yr!=null?S.yr*12:M,cm=CM[S.op]||(CM[S.op]=buildCM(S.op));
   if(!LDC[S.op])LDC[S.op]=buildLD(S.op);const LD=LDC[S.op];
   const T=M>=MAXM?CUT:dOrd(Math.floor(M/12),M%12+1,0);
   let per=[];const nov=[],saz=[],red=[],all=[];let refAll=0,actual=0,novM=0,sPw=0;CL={};
@@ -176,7 +194,7 @@ function compute(){
     if(S.band){if(days===null||days>730)continue;if(S.band==='saz'){if(!isSaz)continue}else if(isSaz||bnd!==S.band)continue}
     CL[c]={bnd,isSaz};
     let ref=0;for(let m=M-6;m<=M-1;m++)ref+=g(m);ref/=6;refAll+=ref;const fm=g(M);actual+=fm;
-    if(first===M){let fat=0,ton=0,ft=0;for(const [m,v] of mp){if(m>=M){fat+=v[0];ton+=v[1];ft+=v[2]}}nov.push({c,n:a.n,v:a.v,s:a.s,first,fat,ton,pt:fat>0?ft/fat:0});novM+=fm;continue}
+    if(first>=m0&&first<=M){let fat=0,ton=0,ft=0;for(const [m,v] of mp){if(m>=first){fat+=v[0];ton+=v[1];ft+=v[2]}}nov.push({c,n:a.n,v:a.v,s:a.s,first,fat,ton,pt:fat>0?ft/fat:0});novM+=fm-(first<M?ref:0);continue}
     let isPer=false;
     if(days!==null&&days<=730){const dl=new Date(L*864e5),mL=dl.getUTCFullYear()*12+dl.getUTCMonth(),den=Math.max(1,Math.min(12,mL-first+1));
       let rf=0,tn=0;for(let m=mL-11;m<=mL;m++){const v=mp.get(m);if(v){rf+=v[0];tn+=v[1]}}rf/=den;tn/=den;
@@ -195,7 +213,7 @@ function compute(){
   sPw=perdBand?per.reduce((t,x)=>t+x.w,0):0;
   // cancelados
   const imp=D.implantados,tc=imp.ticket_por_cliente,ts=imp.ticket_por_segmento,tg=imp.ticket_medio_geral,cn={};
-  for(const f of imp.facts){if(f[0]*12+f[1]-1!==M||!f[6]||f[4]===FI)continue;const c=f[3];if(S.band&&!CL[c])continue;
+  for(const f of imp.facts){const fmi=f[0]*12+f[1]-1;if(fmi<m0||fmi>M||!f[6]||f[4]===FI)continue;const c=f[3];if(S.band&&!CL[c])continue;
     if(S.cli!==''&&c!==S.cli)continue;const a=ATTR[c];if(S.seg!==''&&f[4]!==+S.seg)continue;if(S.vend!==''&&a.v!==+S.vend)continue;
     const r=cn[c]||(cn[c]={c,n:dm.clientes[c],s:f[4],t:0,np:0,emb:{}});r.t+=f[6];r.np++;const e=f[10];r.emb[e]=(r.emb[e]||0)+f[6]}
   const can=Object.values(cn).map(r=>{const tk=(tc[r.c]||ts[r.s]||tg);return Object.assign(r,{tk,val:r.t*tk})});
@@ -205,38 +223,43 @@ function compute(){
   const fin=r=>{r.mg=r.fat-r.pago;r.mp=r.fat>0?r.mg/r.fat:0;r.tk=r.ton>0?r.fat/r.ton:0;return r};
   const topv=o=>{let b=-1,n=-Infinity;for(const k in o)if(o[k]>n){n=o[k];b=+k}return b};
   const build=(src,okf,isF)=>{
-    const cl={},tr={},av3={},T=[0,0,0];
-    for(const f of (src[M]||[])){if(!okf(f))continue;const c=f[3];
-      const r=cl[c]||(cl[c]={cid:c,c:isF?null:c,n:dm.clientes[c],vv:{},fat:0,ton:0,pago:0});r.ne=(r.ne||0)+1;r.fat+=f[9];r.ton+=f[10];r.pago+=f[11];r.vv[f[4]]=(r.vv[f[4]]||0)+f[9];
-      const tk=f[8]<0?-1:f[8];const t=tr[tk]||(tr[tk]={n:tk<0?'Frota própria':(dm.terceiros[tk]||'(sem nome)'),fat:0,ton:0,pago:0,ne:0,cc:{},cl:new Set()});t.ne++;t.cc[c]=(t.cc[c]||0)+1;t.fat+=f[9];t.ton+=f[10];t.pago+=f[11];t.cl.add(c);T[0]+=f[9];T[1]+=f[10];T[2]+=f[11]}
-    for(let m=M-3;m<=M-1;m++)for(const f of (src[m]||[])){if(cl[f[3]]&&okf(f))av3[f[3]]=(av3[f[3]]||0)+f[9]/3}
-    const C=Object.values(cl).map(r=>{fin(r);r.v=isF?topv(r.vv):ATTR[r.cid].v;r.s=isF?FI:ATTR[r.cid].s;r.avg3=av3[r.cid]||0;r.vr=r.avg3>0?r.fat/r.avg3-1:-9;return r}).sort((x,y)=>y.fat-x.fat);
-    const TT=Object.values(tr).map(r=>{r.nc=r.cl.size;fin(r);r.pe=OP.ne?r.ne/OP.ne:0;r.pf=OP.fat?r.fat/OP.fat:0;r.cpc=r.nc?r.ne/r.nc:0;
-      const L=Object.keys(r.cc).map(c=>({c:+c,k:r.cc[c],t:OP.cn[c]||r.cc[c]})).sort((a,b)=>b.k/b.t-a.k/a.t||b.k-a.k);
-      r.dep=L.slice(0,3).map(x=>dm.clientes[x.c]+' ('+x.k+' de '+x.t+')').join('; ');r.dm=L.length?L[0].k/L[0].t:0;return r}).sort((x,y)=>y.fat-x.fat);
+    const cl={},tr={},av3={},T=[0,0,0],nm=M-m0+1,ctt={};
+    const ck=f=>f[14]>=0?f[8]+'|'+f[14]:'x'+f[3]+'|'+f[0]+'|'+f[1]+'|'+f[2]+'|'+f[9];
+    for(let mm=m0;mm<=M;mm++)for(const f of (src[mm]||[])){if(!okf(f))continue;const c=f[3],k=ck(f);
+      const r=cl[c]||(cl[c]={cid:c,c:isF?null:c,n:dm.clientes[c],vv:{},fat:0,ton:0,pago:0,ks:new Set()});r.ks.add(k);r.fat+=f[9];r.ton+=f[10];r.pago+=f[11];r.vv[f[4]]=(r.vv[f[4]]||0)+f[9];
+      (ctt[c]=ctt[c]||new Set()).add(k);
+      const tk=f[8]<0?-1:f[8];const t=tr[tk]||(tr[tk]={n:tk<0?'Frota própria':(dm.terceiros[tk]||'(sem nome)'),fat:0,ton:0,pago:0,ks:new Set(),cc:{},cl:new Set()});
+      if(!t.ks.has(k)){t.ks.add(k);t.cc[c]=(t.cc[c]||0)+1}
+      t.fat+=f[9];t.ton+=f[10];t.pago+=f[11];t.cl.add(c);T[0]+=f[9];T[1]+=f[10];T[2]+=f[11]}
+    for(let m=m0-3;m<=m0-1;m++)for(const f of (src[m]||[])){if(cl[f[3]]&&okf(f))av3[f[3]]=(av3[f[3]]||0)+f[9]/3}
+    const C=Object.values(cl).map(r=>{r.nct=r.ks.size;fin(r);r.v=isF?topv(r.vv):ATTR[r.cid].v;r.s=isF?FI:ATTR[r.cid].s;r.avg3=av3[r.cid]||0;r.vr=r.avg3>0?r.fat/nm/r.avg3-1:-9;return r}).sort((x,y)=>y.ton-x.ton);
+    const TT=Object.values(tr).map(r=>{r.nct=r.ks.size;r.nc=r.cl.size;fin(r);r.pe=OP.ton?r.ton/OP.ton:0;r.pf=OP.fat?r.fat/OP.fat:0;r.cpc=r.nc?r.nct/r.nc:0;
+      const L=Object.keys(r.cc).map(c=>({c:+c,k:r.cc[c],t:(ctt[c]?ctt[c].size:r.cc[c])})).sort((a,b)=>b.k/b.t-a.k/a.t||b.k-a.k);
+      r.dep=L.slice(0,3).map(x=>dm.clientes[x.c]+' ('+x.k+' de '+x.t+')').join('; ');r.dm=L.length?L[0].k/L[0].t:0;return r}).sort((x,y)=>y.ton-x.ton);
     const mgT=T[0]>0?(T[0]-T[2])/T[0]:0;
     for(const r of TT){r.sg=isF?'':(r.mp<mgT&&r.pe<0.02?'Rever':(r.mp<mgT?'Observar':'Manter'))}
     return {C,TT,T,mgT}};
   const okTer=f=>{if(S.op==='0')return false;const c=f[3];return !((S.cli!==''&&c!==S.cli)||(S.seg!==''&&ATTR[c].s!==+S.seg)||(S.vend!==''&&ATTR[c].v!==+S.vend)||(S.band&&!CL[c]))};
   const okSub=f=>!((S.cli!==''&&f[3]!==S.cli)||(S.vend!==''&&f[4]!==+S.vend)||(S.op!==''&&String(f[6])!==S.op));
   const okAll=f=>{const c=f[3];return !((S.cli!==''&&c!==S.cli)||(S.seg!==''&&ATTR[c].s!==+S.seg)||(S.vend!==''&&ATTR[c].v!==+S.vend)||(S.band&&!CL[c]))};
-  const OP={ne:0,fat:0,cn:{},cf:{}};for(const f of (ALLF[M]||[])){if(!okAll(f))continue;OP.ne++;OP.fat+=f[9];OP.cn[f[3]]=(OP.cn[f[3]]||0)+1}
+  const OP={ne:0,fat:0,ton:0,cn:{},cf:{}};for(let mm=m0;mm<=M;mm++)for(const f of (ALLF[mm]||[])){if(!okAll(f))continue;OP.ne++;OP.fat+=f[9];OP.ton+=f[10];OP.cn[f[3]]=(OP.cn[f[3]]||0)+1}
   OP.nc=Object.keys(OP.cn).length;OP.mpc=OP.nc?OP.ne/OP.nc:0;
   const bt=build(SUBF,okTer,false),bs=build(FRF,okSub,true);
   const ter=S.sv==='cli'?bt.C:bt.TT,sub=bs.C,tT=bt.T,sT=bs.T,OPT=OP;
   const sortBy=(l,k)=>l.sort((x,y)=>y[k]-x[k]);sortBy(nov,'fat');sortBy(per,'ref');sortBy(saz,'ref');sortBy(red,'dd');sortBy(can,'val');
   const sP=per.reduce((s,x)=>s+x.ref,0),sZ=saz.reduce((s,x)=>s+x.ref,0),sR=red.reduce((s,x)=>s+x.dd,0);
-  R={ter,sub,tT,sT,OPT,mgT:bt.mgT,nov,per,ina,saz,red,can,refAll,actual,novM,sP,sZ,sPw,sR,sN:nov.reduce((s,x)=>s+x.fat,0),sC:can.reduce((s,x)=>s+x.val,0),tC:can.reduce((s,x)=>s+x.t,0)};
+  R={TT:bt.TT,ter,sub,tT,sT,OPT,mgT:bt.mgT,nov,per,ina,saz,red,can,refAll,actual,novM,sP,sZ,sPw,sR,sN:nov.reduce((s,x)=>s+x.fat,0),sC:can.reduce((s,x)=>s+x.val,0),tC:can.reduce((s,x)=>s+x.t,0)};
 }
-function rr(){compute();kp();wf();vd();tabs();table()}
+function rr(){compute();kp();wf();vd();tabs();table();clr();if(S.resumo)exec();else $('#exec').innerHTML=''}
+function clr(){const n=(S.op!==''?1:0)+(S.seg!==''?1:0)+(S.vend!==''?1:0)+(S.cli!==''?1:0)+(S.band!==''?1:0)+(S.yr!=null||S.mes!==(PARCIAL?MAXM-1:MAXM)?1:0)+(S.minRed!==0.1||S.baseRed!==10000||S.minPer!==0?1:0);$('#bClr').textContent='Remover filtros'+(n?' ('+n+')':'');$('#bClr').disabled=!n;$('#bClr').style.opacity=n?1:.5}
 function kp(){
   const K=[['nov','Clientes novos',R.nov.length,brlc(R.sN)+' faturados desde a entrada','g'],['per',S.band===''?'Sem comprar 60 a 179 dias':'Sem comprar: '+FXL[S.band],R.per.length,brlc(R.sP)+' por mês'+(S.band===''?' · '+R.ina.length+' inativos 180+ · '+R.saz.length+' sazonais':''),'r'],['red','Reduziram o consumo',R.red.length,brlc(R.sR)+' por mês a menos','y'],['can','Cancelamentos',R.can.length+' clientes',nf(R.tC)+' t · '+brlc(R.sC)+' est.','r']];
   const net=R.novM-R.sPw-R.sR;let h=K.map(k=>'<div class="kpi '+k[4]+(S.tab===k[0]?' sel':'')+'" data-t="'+k[0]+'"><div class="l">'+k[1]+'</div><div class="v">'+k[2]+'</div><div class="s">'+k[3]+'</div></div>').join('');
-  h+='<div class="kpi n"><div class="l">Saldo líquido da carteira</div><div class="v" style="color:'+(net<0?'var(--bad)':'var(--ok)')+'">'+brlc(net)+'</div><div class="s">novos no mês menos perdidos menos queda, por mês</div></div>';
+  h+='<div class="kpi n"><div class="l">Saldo líquido da carteira</div><div class="v" style="color:'+(net<0?'var(--bad)':'var(--ok)')+'">'+brlc(net)+'</div><div class="s">'+(S.yr!=null?'novos no ano':'novos no mês')+' menos perdidos menos queda, por mês</div></div>';
   $('#kp').innerHTML=h;document.querySelectorAll('.kpi[data-t]').forEach(e=>e.onclick=()=>{S.tab=e.dataset.t;S.sel=null;rr()});
 }
 function wf(){
-  const M=S.mes;$('#wfSub').textContent='Média mensal de '+lab(M-6)+' a '+lab(M-1)+' até '+lab(M)+'.';
+  const M=S.mes;$('#wfSub').textContent='Média mensal de '+lab(M-6)+' a '+lab(M-1)+' até '+lab(M)+'.'+(S.yr!=null?' Ponte do último mês do período; novos, cancelamentos e terceiros somam o ano todo.':'');
   const res=R.actual-(R.refAll-R.sPw-R.sR+R.novM);
   const st=[['Média 6 meses',R.refAll,'t'],[S.band===''?'Sem comprar 60d+':'Sem comprar',-R.sPw,'d'],['Reduziram',-R.sR,'d'],['Novos',R.novM,'u'],['Demais variações',res,res<0?'d':'u'],[lab(M),R.actual,'t']];
   const W=640,H=250,m={l:8,r:8,t:26,b:44},iw=W-m.l-m.r,ih=H-m.t-m.b;
@@ -260,7 +283,7 @@ function cols(){const dm=DATA.dims,V=x=>sh(dm.vendedores[x.v]||''),G=x=>dm.segme
   return {per:[['Cliente','n'],['Vendedor','v',V],['Segmento','s',G],['Dias sem comprar','days',x=>nf(x.days),1],['Faixa','fx',x=>FXL[x.fx]],['Última compra','lastd',x=>dstr(x.lastd),1],['Média mensal (12m até a última)','ref',x=>brl(x.ref),1],['Ton/mês','ton',x=>nf(x.ton)+' t',1],['Sazonal (anos com a mesma pausa)','ys',x=>x.ys.length?x.ys.join(', '):'-']],
   red:[['Cliente','n'],['Vendedor','v',V],['Segmento','s',G],['Média 12m antes','pri',x=>brl(x.pri),1],['Média últimos 3m','rec',x=>brl(x.rec),1],['Queda mensal','dd',x=>brl(x.dd),1],['Queda %','pc',x=>nf(x.pc*100)+'%',1],['Faixa','pc',x=>x.pc>=0.3?'30% ou mais':x.pc>=0.2?'20 a 30%':'10 a 20%']],
   can:[['Cliente','n'],['Segmento','s',G],['Programações','np',x=>x.np,1],['Ton canceladas','t',x=>nf(x.t)+' t',1],['Ticket R$/t','tk',x=>nf(x.tk),1],['Receita estimada','val',x=>brl(x.val),1]],
-  ter:S.sv==='cli'?[['Cliente','n'],['Vendedor','v',V],['Segmento','s',G],['Faturado','fat',x=>brl(x.fat),1],['Ton','ton',x=>nf(x.ton)+' t',1],['Ticket R$/t','tk',x=>nf(x.tk),1],['Pago ao terceiro','pago',x=>brl(x.pago),1],['Margem R$','mg',x=>brl(x.mg),1],['Margem %','mp',x=>nf(x.mp*100,1)+'%',1],['Média 3 meses antes','avg3',x=>brl(x.avg3),1],['Variação','vr',x=>x.vr===-9?'-':nf(x.vr*100)+'%',1]]:[['Transportadora (terceiro)','n'],['CT-es','ne',x=>x.ne,1],['% dos CT-es da operação','pe',x=>nf(x.pe*100,1)+'%',1],['Faturado','fat',x=>brl(x.fat),1],['% do faturamento da operação','pf',x=>nf(x.pf*100,1)+'%',1],['Clientes','nc',x=>x.nc,1],['CT-es por cliente','cpc',x=>nf(x.cpc,1),1],['Pago ao terceiro','pago',x=>brl(x.pago),1],['Margem %','mp',x=>nf(x.mp*100,1)+'%',1],['Maior dependência (CT-es dele de total do cliente)','dep',x=>x.dep],['Sinal','sg',x=>x.sg]],
+  ter:S.sv==='cli'?[['Cliente','n'],['Vendedor','v',V],['Segmento','s',G],['Faturado','fat',x=>brl(x.fat),1],['Ton','ton',x=>nf(x.ton)+' t',1],['Ticket R$/t','tk',x=>nf(x.tk),1],['Pago ao terceiro','pago',x=>brl(x.pago),1],['Margem R$','mg',x=>brl(x.mg),1],['Margem %','mp',x=>nf(x.mp*100,1)+'%',1],['Média 3 meses antes','avg3',x=>brl(x.avg3),1],['Variação','vr',x=>x.vr===-9?'-':nf(x.vr*100)+'%',1]]:[['Transportadora (terceiro)','n'],['Contratos (CTRB)','nct',x=>x.nct,1],['Ton embarcada','ton',x=>nf(x.ton)+' t',1],['% da tonelagem da operação','pe',x=>nf(x.pe*100,1)+'%',1],['Faturado','fat',x=>brl(x.fat),1],['% do faturamento da operação','pf',x=>nf(x.pf*100,1)+'%',1],['Clientes','nc',x=>x.nc,1],['Contratos por cliente','cpc',x=>nf(x.cpc,1),1],['Pago ao terceiro','pago',x=>brl(x.pago),1],['Margem %','mp',x=>nf(x.mp*100,1)+'%',1],['Maior dependência (contratos dele de total do cliente)','dep',x=>x.dep],['Sinal','sg',x=>x.sg]],
   sub:[['Cliente (transportadora)','n'],['Vendedor','v',V],['Faturado','fat',x=>brl(x.fat),1],['Ton','ton',x=>nf(x.ton)+' t',1],['Ticket R$/t','tk',x=>nf(x.tk),1],['Frete pago','pago',x=>brl(x.pago),1],['Resultado R$','mg',x=>brl(x.mg),1],['Resultado %','mp',x=>nf(x.mp*100,1)+'%',1],['Média 3 meses antes','avg3',x=>brl(x.avg3),1],['Variação','vr',x=>x.vr===-9?'-':nf(x.vr*100)+'%',1]],
   nov:[['Cliente','n'],['Vendedor','v',V],['Segmento','s',G],['1ª compra','first',x=>lab(x.first)],['Faturado desde a entrada','fat',x=>brl(x.fat),1],['Ton','ton',x=>nf(x.ton)+' t',1],['% terceiro','pt',x=>nf(x.pt*100)+'%',1]]}[S.tab]}
 function table(){
@@ -268,7 +291,7 @@ function table(){
   const sk=S.sort[S.tab];
   if(sk){const k=sk[0],d=sk[1];rows.sort((a,b)=>{const x=a[k],y=b[k];return (typeof x==='string'?x.localeCompare(y,'pt-BR'):x-y)*d})}
   if(S.resumo)rows=rows.slice(0,5);
-  const main=S.tab==='per'?'ref':S.tab==='red'?'dd':S.tab==='can'?'val':'fat',mx=Math.max(1,...rows.map(r=>r[main]));const colr=S.tab==='nov'?'var(--ok)':'var(--bad)';
+  const main=S.tab==='per'?'ref':S.tab==='red'?'dd':S.tab==='can'?'val':S.tab==='ter'?'ton':'fat',mx=Math.max(1,...rows.map(r=>r[main]));const colr=S.tab==='nov'?'var(--ok)':'var(--bad)';
   let h=chips+'<div class="opts"><b style="color:var(--navy);font-size:14px">'+TB.find(t=>t[0]===S.tab)[1]+'</b>';
   if(S.tab==='red')h+='<label>Queda mínima <select id="oMinRed">'+[0.1,0.2,0.3].map(v=>'<option value="'+v+'"'+(v===S.minRed?' selected':'')+'>'+v*100+'%</option>').join('')+'</select></label><label>Base mínima (R$/mês) <select id="oBase">'+[5000,10000,20000,50000].map(v=>'<option value="'+v+'"'+(v===S.baseRed?' selected':'')+'>'+brl(v)+'</option>').join('')+'</select></label>';
   if(S.tab==='per')h+='<label>Média mínima <select id="oMinPer">'+[0,5000,10000,20000].map(v=>'<option value="'+v+'"'+(v===S.minPer?' selected':'')+'>'+(v?brl(v)+'/mês':'Todos')+'</option>').join('')+'</select></label>';
@@ -278,8 +301,8 @@ function table(){
   rows.forEach((r,i)=>{h+='<tr class="row'+(r.c!=null&&S.sel===r.c?' sel':'')+'"'+(r.c==null?'':' data-c="'+r.c+'"')+'>'+C.map(c=>{let v=c[2]?c[2](r):r[c[1]];if(c[1]===main)v='<span class="bar" style="width:'+Math.round(r[main]/mx*70)+'px;background:'+colr+'"></span>'+v;else v=esc(v);return '<td class="'+(c[3]?'num':'')+'">'+v+'</td>'}).join('')+'</tr>'});
   if(!rows.length)h+='<tr><td colspan="'+C.length+'" class="note" style="padding:16px">Nenhum cliente com esses filtros.</td></tr>';
   if(S.tab==='can'&&S.op!=='')h+='</table></div><p class="note">A aba IMPLANTADOS não informa a frota. Os cancelamentos abaixo valem para o total (própria + subcontratação), mesmo com a operação filtrada. Respeitam mês, segmento, vendedor e cliente.</p><table style="display:none">';
-  const mgT=T=>T[0]?(T[0]-T[2])/T[0]*100:0,tl=(T,t)=>'<p class="note" style="margin:0 0 10px">'+t+' no mês: <b>'+brl(T[0])+'</b> faturados, '+nf(T[1])+' t, pago ao terceiro '+brl(T[2])+', margem <b>'+brl(T[0]-T[2])+'</b> ('+nf(mgT(T),1)+'%).';
-  const hint=S.tab==='ter'?tl(R.tT,'Terceirização (exceto segmento FROTA)')+(S.op==='0'?' Operação filtrada em frota própria: sem terceirização.':'')+(S.sv==='trp'?' Operação no mês (todas as frotas, sem FROTA): '+nf(R.OPT.ne)+' CT-es, '+brl(R.OPT.fat)+', '+nf(R.OPT.nc)+' clientes, média de '+nf(R.OPT.mpc,1)+' CT-es por cliente. Embarque = CT-e emitido. Sinal: Rever = margem abaixo da média da terceirização ('+nf(R.mgT*100,1)+'%) e menos de 2% dos CT-es; Observar = margem abaixo da média; Manter = margem igual ou acima. É um ponto de partida, a decisão considera segurança e atendimento.':'')+'</p>':S.tab==='sub'?tl(R.sT,'Subcontratação (segmento FROTA)').replace('pago ao terceiro','frete pago').replace('margem','resultado')+' Só esta aba mostra o segmento FROTA. Todos os CT-es desse segmento são de frota própria, então o cliente é a própria transportadora.</p>':S.tab==='per'&&S.band===''?'<p class="note" style="margin:0 0 10px">Mostrando 60 a 179 dias sem comprar. Use "Tempo sem comprar" no topo para ver inativos, sazonais ou clientes ativos.</p>':'';
+  const mgT=T=>T[0]?(T[0]-T[2])/T[0]*100:0,tl=(T,t)=>'<p class="note" style="margin:0 0 10px">'+t+(S.yr!=null?' no período':' no mês')+': <b>'+brl(T[0])+'</b> faturados, '+nf(T[1])+' t, pago ao terceiro '+brl(T[2])+', margem <b>'+brl(T[0]-T[2])+'</b> ('+nf(mgT(T),1)+'%).';
+  const hint=S.tab==='ter'?tl(R.tT,'Terceirização (exceto segmento FROTA)')+(S.op==='0'?' Operação filtrada em frota própria: sem terceirização.':'')+(S.sv==='trp'?' Terceiros controlados por contrato (CTRB; um contrato pode ter vários CT-es) e ordenados por tonelada embarcada. Operação no período (todas as frotas, sem FROTA): '+nf(R.OPT.ton)+' t, '+nf(R.OPT.ne)+' CT-es, '+brl(R.OPT.fat)+', '+nf(R.OPT.nc)+' clientes, média de '+nf(R.OPT.mpc,1)+' CT-es por cliente. Embarque = CT-e emitido, agrupado por contrato. Sinal: Rever = margem abaixo da média da terceirização ('+nf(R.mgT*100,1)+'%) e menos de 2% da tonelagem da operação; Observar = margem abaixo da média; Manter = margem igual ou acima. É um ponto de partida, a decisão considera segurança e atendimento.':'')+'</p>':S.tab==='sub'?tl(R.sT,'Subcontratação (segmento FROTA)').replace('pago ao terceiro','frete pago').replace('margem','resultado')+' Só esta aba mostra o segmento FROTA. Todos os CT-es desse segmento são de frota própria, então o cliente é a própria transportadora.</p>':S.tab==='per'&&S.band===''?'<p class="note" style="margin:0 0 10px">Mostrando 60 a 179 dias sem comprar. Use "Tempo sem comprar" no topo para ver inativos, sazonais ou clientes ativos.</p>':'';
   $('#panel').innerHTML=hint+h+'</table></div><div id="det"></div>';
   document.querySelectorAll('#panel th').forEach(th=>th.onclick=()=>{const k=th.dataset.k,cur=S.sort[S.tab];S.sort[S.tab]=[k,cur&&cur[0]===k?-cur[1]:(k==='n'||k==='v'||k==='s'?1:-1)];table()});
   document.querySelectorAll('tr.row[data-c]').forEach(e=>e.onclick=()=>{S.sel=+e.dataset.c;table()});
@@ -288,6 +311,85 @@ function table(){
   $('#bCopy').onclick=e=>{const t=C.map(c=>c[0]).join('\t')+'\n'+rows.map(r=>C.map(c=>{let v=c[2]?c[2](r):r[c[1]];return String(v).replace(/[\t\n]/g,' ')}).join('\t')).join('\n');const b=e.currentTarget;const done=m=>{const o=b.textContent;b.textContent=m;setTimeout(()=>b.textContent=o,1600)};try{navigator.clipboard.writeText(t).then(()=>done('Copiado'),()=>done('Não copiou'))}catch(x){done('Não copiou')}};
   if(S.sel!=null&&!S.resumo)detail(S.sel);
 }
+// ===== Resumo para diretoria: relatorio executivo dinamico, montado a partir de R e dos filtros ativos =====
+function exSeries(){const cm=CM[S.op]||CM[''],out=[],M=S.mes;
+  for(let m=M-11;m<=M;m++){let t=0;for(const cs in cm){const c=+cs,a=ATTR[c];if(S.cli!==''&&c!==S.cli)continue;if(S.seg!==''&&a.s!==+S.seg)continue;if(S.vend!==''&&a.v!==+S.vend)continue;const v=cm[c].get(m);if(v)t+=v[0]}out.push([m,t])}
+  return out}
+function exBars(items,color,fmt){const mx=Math.max(1,...items.map(i=>i[1]));
+  return '<div class="xb">'+items.map(i=>'<div class="xr"><span class="xl" title="'+esc(i[0])+'">'+esc(i[0])+'</span><span class="xtk"><i style="width:'+Math.max(2,Math.round(i[1]/mx*100))+'%;background:'+color+'"></i></span><b>'+fmt(i[1])+'</b></div>').join('')+'</div>'}
+function exTrend(ser){const W=640,H=150,m={l:6,r:6,t:20,b:24},iw=W-m.l-m.r,ih=H-m.t-m.b,mx=Math.max(1,...ser.map(x=>x[1])),bw=iw/ser.length;
+  let h='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Faturamento dos últimos 12 meses">';
+  ser.forEach((x,i)=>{const bh=x[1]/mx*ih,xx=m.l+i*bw+bw*0.14,w=bw*0.72,cur=x[0]===S.mes;
+    h+='<rect x="'+xx+'" y="'+(m.t+ih-bh)+'" width="'+w+'" height="'+Math.max(1,bh)+'" rx="2" fill="'+(cur?'#A67F3C':'#4F7492')+'"/><text x="'+(xx+w/2)+'" y="'+(m.t+ih-bh-4)+'" text-anchor="middle" font-size="10" fill="#1C2733">'+brlc(x[1]).replace('R$ ','')+'</text><text x="'+(xx+w/2)+'" y="'+(H-8)+'" text-anchor="middle" font-size="10" fill="#6B7A8B">'+lab(x[0])+'</text>'});
+  return h+'</svg>'}
+function exDelta(a,b,bad,fmt){if(b==null)return '';const d=a-b;if(Math.abs(d)<0.5)return '<span class="xd">igual ao mês anterior</span>';const up=d>0,pior=bad?up:!up;
+  return '<span class="xd" style="color:'+(pior?'var(--bad)':'var(--ok)')+'">'+(up?'▲ ':'▼ ')+fmt(Math.abs(d))+' vs. mês anterior</span>'}
+function exFiltros(){const dm=DATA.dims,o=[];if(S.op!=='')o.push(S.op==='0'?'frota própria':'subcontratação');if(S.seg!=='')o.push('segmento '+dm.segmentos[+S.seg]);if(S.vend!=='')o.push('vendedor '+sh(dm.vendedores[+S.vend]));if(S.cli!=='')o.push('cliente '+dm.clientes[S.cli]);if(S.band!=='')o.push('faixa '+FXL[S.band]);return o.length?o.join(', '):'nenhum (carteira inteira)'}
+function exec(){
+  const dm=DATA.dims,M=S.mes,yr=S.yr!=null;
+  const per=yr?('o ano de '+S.yr+' (jan a '+MN[M%12]+')'):(ML[M%12].toLowerCase()+' de '+Math.floor(M/12));
+  const parc=M===MAXM&&PARCIAL;
+  let P=null;
+  if(!yr){const sM=S.mes,sA=ATTR,sR=R,sC=CL;try{S.mes=M-1;ATTR=buildAttr(M-1);compute();P=R}catch(e){P=null}S.mes=sM;ATTR=sA;R=sR;CL=sC}
+  const d=R.actual-R.refAll,dp=R.refAll?d/R.refAll:0,res=R.actual-(R.refAll-R.sPw-R.sR+R.novM);
+  const drivers=[['clientes que pararam de comprar há 60 dias ou mais',-R.sPw],['clientes que reduziram o consumo',-R.sR],['clientes novos',R.novM],['oscilação dos demais clientes',res]];
+  const worst=drivers.filter(x=>x[1]<0).sort((a,b)=>a[1]-b[1])[0],best=drivers.filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1])[0];
+  const share=(l,k,n)=>{const t=l.reduce((s,x)=>s+x[k],0),a=l.slice(0,n).reduce((s,x)=>s+x[k],0);return t?a/t:0};
+  const grp=(l,k,key)=>{const g={};l.forEach(x=>{const n=key(x);g[n]=(g[n]||0)+x[k]});return Object.entries(g).sort((a,b)=>b[1]-a[1])};
+  const nmv=x=>sh(dm.vendedores[x]||'sem vendedor');
+  const pctf=v=>nf(v*100)+'%';
+  const lblM=yr?'no último mês do período ('+lab(M)+')':'em '+lab(M);
+  const TT=R.TT||[];
+  let H='<div class="ex"><div class="xhead"><div><h2 style="margin:0;color:var(--navy)">Resumo para a diretoria</h2><p class="note" style="margin:2px 0 0">Período analisado: <b>'+per+'</b>'+(parc?' · mês corrente parcial, os números podem mudar até o fechamento':'')+'. Filtros ativos: '+esc(exFiltros())+'.</p></div><button class="btn l" type="button" onclick="window.print()">Imprimir ou salvar em PDF</button></div>';
+  H+='<div class="xs"><h3>1. O que você está vendo</h3><p class="lead">'+(yr?'No último mês do período ('+lab(M)+')':'Em '+lab(M))+', os clientes considerados faturaram <b>'+brlc(R.actual)+'</b>, '+(d<0?'<b style="color:var(--bad)">'+pctf(Math.abs(dp))+' abaixo</b>':'<b style="color:var(--ok)">'+pctf(Math.abs(dp))+' acima</b>')+' da média mensal dos 6 meses anteriores ('+brlc(R.refAll)+'), uma diferença de <b>'+(d<0?'-':'+')+brlc(Math.abs(d))+'</b>.'+(worst?' O que mais pesou foi o grupo de <b>'+worst[0]+'</b> ('+brlc(worst[1])+' por mês).':'')+(best?' O que mais ajudou foi o de <b>'+best[0]+'</b> (+'+brlc(best[1])+').':'')+'</p>';
+  const net=R.novM-R.sPw-R.sR,fc=v=>nf(v),fb=v=>brlc(v);
+  const tiles=[
+    ['Faturado '+lblM,brlc(R.actual),exDelta(R.actual,P?P.actual:null,false,fb),''],
+    ['Sem comprar (perdidos)',R.per.length+' clientes',brlc(R.sP)+' por mês '+exDelta(R.per.length,P?P.per.length:null,true,fc),'r'],
+    ['Reduziram o consumo',R.red.length+' clientes',brlc(R.sR)+' por mês a menos '+exDelta(R.red.length,P?P.red.length:null,true,fc),'y'],
+    ['Clientes novos'+(yr?' no período':''),R.nov.length+' clientes',brlc(R.sN)+' faturados '+exDelta(R.nov.length,P?P.nov.length:null,false,fc),'g'],
+    ['Cancelamentos'+(yr?' no período':''),nf(R.tC)+' t',brlc(R.sC)+' est. em '+R.can.length+' clientes '+exDelta(R.tC,P?P.tC:null,true,v=>nf(v)+' t'),'r'],
+    ['Saldo líquido da carteira',brlc(net),'novos menos perdidos menos queda, por mês '+exDelta(net,P?(P.novM-P.sPw-P.sR):null,false,fb),net<0?'r':'g']];
+  H+='<div class="xtiles">'+tiles.map(t=>'<div class="xtile '+t[3]+'"><div class="l">'+t[0]+'</div><div class="v">'+t[1]+'</div><div class="s">'+t[2]+'</div></div>').join('')+'</div>';
+  H+='<div class="xtwo"><div class="card"><h3>Faturamento dos últimos 12 meses</h3><p class="sub">Barra dourada é o mês de referência.</p>'+exTrend(exSeries())+'</div><div class="card"><h3>Ponte da receita mensal</h3><p class="sub">'+esc($('#wfSub').textContent)+'</p>'+$('#wf').innerHTML+'</div></div></div>';
+  // 2 por que
+  const c=[];
+  if(R.per.length){const t3=R.per.slice(0,3),gv=grp(R.per,'ref',x=>nmv(x.v)),gs=grp(R.per,'ref',x=>dm.segmentos[x.s]),hot=R.per.filter(x=>x.days<90),hotV=hot.reduce((s,x)=>s+x.ref,0);
+    c.push('<b>Perdidos.</b> '+R.per.length+' clientes estão há 60 dias ou mais sem comprar e deixaram de gerar <b>'+brlc(R.sP)+'</b> por mês (média dos 12 meses até a última compra). Os 3 maiores ('+t3.map(x=>esc(sh(x.n))).join(', ')+') concentram <b>'+pctf(share(R.per,'ref',3))+'</b> desse valor, '+(share(R.per,'ref',3)>0.5?'ou seja, o problema está em poucos nomes e não espalhado pela carteira.':'ou seja, a perda está espalhada pela carteira.')+(gv[0]?' O vendedor com maior perda é <b>'+esc(gv[0][0])+'</b> ('+brlc(gv[0][1])+', '+pctf(gv[0][1]/R.sP)+' do total)':'')+(gs[0]?' e o segmento é <b>'+esc(gs[0][0])+'</b> ('+pctf(gs[0][1]/R.sP)+').':'.')+(hot.length?' Desses, <b>'+hot.length+' estão na janela de 60 a 89 dias</b> ('+brlc(hotV)+' por mês), quando a recuperação ainda é mais provável.':'')+(R.saz.length?' Outros '+R.saz.length+' clientes ('+brlc(R.sZ)+' por mês) têm pausa sazonal, com o mesmo padrão em anos anteriores: tendem a voltar e não entram na conta de perdidos.':'')+(R.ina.length?' Há ainda '+R.ina.length+' inativos há 180 dias ou mais, que já são perda consolidada.':''))}
+  if(R.red.length){const gv=grp(R.red,'dd',x=>nmv(x.v)),pri=R.red.reduce((s,x)=>s+x.pri,0);
+    c.push('<b>Redução de consumo.</b> '+R.red.length+' clientes ainda compram, porém menos: caíram em média <b>'+pctf(pri?R.sR/pri:0)+'</b> contra a própria média anterior, o que tira <b>'+brlc(R.sR)+'</b> por mês. Os 3 maiores ('+R.red.slice(0,3).map(x=>esc(sh(x.n))).join(', ')+') respondem por '+pctf(share(R.red,'dd',3))+'.'+(gv[0]?' A maior exposição está no vendedor <b>'+esc(gv[0][0])+'</b> ('+brlc(gv[0][1])+').':'')+' A base de faturamento não mostra o motivo (pode ser preço, concorrente, ritmo de produção do cliente ou carga indo para outro modal): é preciso conversar com o cliente.')}
+  if(R.can.length){const emb={};R.can.forEach(x=>{for(const k in x.emb)emb[k]=(emb[k]||0)+x.emb[k]});const te=Object.entries(emb).sort((a,b)=>b[1]-a[1])[0],nE=DATA.implantados.embarcadores||[];
+    c.push('<b>Cancelamentos.</b> '+nf(R.tC)+' t canceladas em '+R.can.length+' clientes'+(yr?' no período':'')+', estimadas em <b>'+brlc(R.sC)+'</b> de receita (toneladas vezes o ticket médio histórico de cada cliente, não é receita real). O maior é '+esc(sh(R.can[0].n))+' ('+nf(R.can[0].t)+' t)'+(te?' e o embarcador com mais cancelamento é '+esc(nE[te[0]]||'não identificado')+' ('+nf(te[1])+' t).':'.')+' A aba IMPLANTADOS não informa o motivo, então a causa precisa ser levantada com a operação.')}
+  if(R.nov.length){const wpt=R.sN>0?R.nov.reduce((s,x)=>s+x.pt*x.fat,0)/R.sN:0,cob=R.sPw+R.sR;
+    c.push('<b>Novos.</b> '+R.nov.length+' clientes fizeram a primeira compra '+(yr?'no período':'no mês')+', com <b>'+brlc(R.sN)+'</b> faturados desde a entrada ('+brlc(R.sN/R.nov.length)+' por cliente) e '+pctf(wpt)+' em frota de terceiros. '+(yr?'':Math.max(0,R.novM)<cob?'No mês, os novos repõem apenas <b>'+pctf(cob>0?Math.max(0,R.novM)/cob:0)+'</b> do que se perdeu em perdidos e queda: a base está encolhendo.':'Os novos compensam o que se perdeu em perdidos e queda.'))}
+  if(R.tT[0]>0&&TT.length){const t3=TT.slice(0,3),tt=TT.reduce((s,x)=>s+x.ton,0),rev=TT.filter(x=>x.sg==='Rever'),nct=TT.reduce((s,x)=>s+x.nct,0);
+    c.push('<b>Terceirização.</b> '+nf(R.tT[1])+' t embarcadas em '+nf(nct)+' contratos (CTRB) de '+TT.length+' transportadoras, com faturamento de '+brlc(R.tT[0])+' e margem de <b>'+nf(R.mgT*100,1)+'%</b>. As 3 maiores por tonelada ('+t3.map(x=>esc(sh(x.n))).join(', ')+') somam '+pctf(tt?t3.reduce((s,x)=>s+x.ton,0)/tt:0)+' da tonelagem terceirizada'+(rev.length?'. Sinal <b>Rever</b> em '+rev.length+': '+rev.slice(0,3).map(x=>esc(sh(x.n))+' ('+nf(x.mp*100,1)+'%)').join(', ')+' (margem abaixo da média e menos de 2% da tonelagem da operação).':'.'))}
+  if(R.sT[0]>0)c.push('<b>Subcontratação (segmento FROTA).</b> '+nf(R.sT[1])+' t e '+brlc(R.sT[0])+' faturados, com resultado de '+nf((R.sT[0]-R.sT[2])/R.sT[0]*100,1)+'% depois do frete pago. Fica fora das demais análises.');
+  H+='<div class="xs"><h3>2. Por que os números estão assim</h3>'+(c.length?'<ul class="xl2">'+c.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'<p class="note">Sem eventos relevantes com os filtros atuais.</p>')+(P?'<p class="note"><b>Em relação a '+lab(M-1)+':</b> perdidos de '+P.per.length+' para '+R.per.length+' clientes ('+brlc(P.sP)+' para '+brlc(R.sP)+' por mês); queda de '+P.red.length+' para '+R.red.length+'; novos de '+P.nov.length+' para '+R.nov.length+'; cancelamento de '+nf(P.tC)+' t para '+nf(R.tC)+' t.</p>':'')+'</div>';
+  // 3 onde
+  H+='<div class="xs"><h3>3. Onde estão os maiores valores</h3><div class="xdg">'
+   +'<div class="card"><h3>Maiores perdidos (R$/mês)</h3>'+(R.per.length?exBars(R.per.slice(0,6).map(x=>[sh(x.n)+' ('+x.days+'d)',x.ref]),'#B3432E',brlc):'<p class="note">Nenhum.</p>')+'</div>'
+   +'<div class="card"><h3>Maiores quedas (R$/mês)</h3>'+(R.red.length?exBars(R.red.slice(0,6).map(x=>[sh(x.n),x.dd]),'#A67F3C',brlc):'<p class="note">Nenhum.</p>')+'</div>'
+   +'<div class="card"><h3>Maiores cancelamentos (t)</h3>'+(R.can.length?exBars(R.can.slice(0,6).map(x=>[sh(x.n),x.t]),'#4F7492',v=>nf(v)+' t'):'<p class="note">Nenhum.</p>')+'</div></div>'
+   +'<div class="xtwo"><div class="card"><h3>Terceiros por tonelada embarcada</h3><p class="sub">Nome, contratos e margem de cada transportadora.</p>'+(TT.length?exBars(TT.slice(0,6).map(x=>[sh(x.n)+' · '+x.nct+' contr. · '+nf(x.mp*100)+'%',x.ton]),'#0C2442',v=>nf(v)+' t'):'<p class="note">Sem terceirização no período.</p>')+'</div><div class="card"><h3>Perdas por '+(S.gb==='v'?'vendedor':'segmento')+'</h3>'+$('#vd').innerHTML+'</div></div></div>';
+  // 4 acoes
+  const A=[];
+  const rec=(R.per.filter(x=>x.days<120).length?R.per.filter(x=>x.days<120):R.per).slice(0,5);
+  if(rec.length)A.push({v:rec.reduce((s,x)=>s+x.ref,0),t:'Reativar os maiores clientes parados',w:'Contato direto, com proposta e visita se preciso, nos '+rec.length+' maiores perdidos mais recentes: '+rec.map(x=>esc(sh(x.n))+' ('+esc(nmv(x.v))+', '+x.days+' dias)').join('; ')+'. Quanto mais tempo parado, menor a chance de voltar.',u:'por mês'});
+  const rd=R.red.slice(0,5);
+  if(rd.length)A.push({v:rd.reduce((s,x)=>s+x.dd,0),t:'Descobrir por que os maiores estão comprando menos',w:'Reunião com '+rd.map(x=>esc(sh(x.n))+' ('+esc(nmv(x.v))+')').join('; ')+'. Levantar se houve perda de preço, concorrente, mudança de operação ou problema de atendimento e fechar um plano por cliente.',u:'por mês'});
+  const cn=R.can.slice(0,5);
+  if(cn.length)A.push({v:cn.reduce((s,x)=>s+x.val,0),t:'Atacar a causa dos cancelamentos',w:'Levantar com a operação o motivo dos cancelamentos de '+cn.map(x=>esc(sh(x.n))).join(', ')+' (falta de veículo, prazo, preço ou decisão do cliente). Se for disponibilidade de frota, é falha nossa e recuperável.',u:'de receita estimada'});
+  const rv=TT.filter(x=>x.sg==='Rever');
+  if(rv.length){const g=rv.reduce((s,x)=>s+Math.max(0,(R.mgT-x.mp)*x.fat),0);A.push({v:g,t:'Renegociar ou trocar transportadoras com margem baixa',w:'Rever contratos com '+rv.slice(0,4).map(x=>esc(sh(x.n))+' ('+nf(x.mp*100,1)+'% de margem)').join('; ')+'. O valor é o ganho de margem se chegassem à média da terceirização ('+nf(R.mgT*100,1)+'%). Avaliar segurança e atendimento antes de cortar.',u:'de margem no período'})}
+  const need=R.sPw+R.sR-R.novM;
+  if(need>0&&R.nov.length&&R.sN>0){const av=R.sN/R.nov.length;A.push({v:need,t:'Repor a carteira com clientes novos',w:'Para empatar perdidos e queda é preciso ao menos '+Math.ceil(need/Math.max(1,av))+' novos clientes por mês no ticket dos novos atuais ('+brlc(av)+' por cliente, faturado desde a entrada). Priorizar a aba Expansão, nos segmentos e regiões onde a FATRAN já opera.',u:'por mês a repor'})}
+  A.sort((a,b)=>b.v-a.v);
+  H+='<div class="xs"><h3>4. O que pode ser feito para mudar o resultado</h3><p class="note">Ordenado pelo valor em jogo. Os valores vêm da base (média mensal dos clientes citados). A chance de recuperar cada um depende da conversa comercial.</p><div class="xact">'+(A.length?A.map((a,i)=>'<div class="xa"><div class="xn">'+(i+1)+'</div><div><div class="xt1">'+a.t+' <span class="pill">'+brlc(a.v)+' '+a.u+'</span></div><div class="note" style="color:var(--text)">'+a.w+'</div></div></div>').join(''):'<p class="note">Sem ações sugeridas para os filtros atuais.</p>')+'</div></div>';
+  H+='<p class="note">Definições e regras: seção Definições no fim do painel. O texto é gerado automaticamente a partir dos números da tela e muda com os filtros e o período.</p></div>';
+  $('#exec').innerHTML=H;
+}
+
 function detail(c){
   const D=DATA,dm=D.dims,a=ATTR[c],M=S.mes,mp=(CM[S.op]||CM[''])[c]||new Map();
   const hs=[];for(let m=M-23;m<=Math.max(M,Math.min(MAXM,M+2));m++){const v=mp.get(m)||[0,0,0,0];hs.push([m,v[0]-v[2],v[2]])}
